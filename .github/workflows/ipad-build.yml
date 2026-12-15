@@ -21,10 +21,17 @@ on:
 
 permissions:
   contents: read
+  # To reuse an earlier run's browser build (REUSE_WEB_RUN).
+  actions: read
 
 concurrency:
   group: ipad-build
   cancel-in-progress: false
+
+env:
+  # The run whose browser build to reuse instead of building again (over an hour). Set it only
+  # while nothing the browser build reads has changed since that run; empty builds afresh.
+  REUSE_WEB_RUN: "49500547387"
 
 jobs:
   web:
@@ -34,6 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Add swap
+        if: env.REUSE_WEB_RUN == ''
         # wasm-bindgen and wasm-opt hold the whole app's wasm in memory (several hundred MB on
         # disk); without more room the hosted runner is shut down while they run.
         run: |
@@ -44,14 +52,17 @@ jobs:
           free -h
           df -h / /mnt
       - uses: dtolnay/rust-toolchain@1.99.1
+        if: env.REUSE_WEB_RUN == ''
         with:
           targets: wasm32-unknown-unknown
       # Keeps the compiled crates between runs, also after a failed one: a cold build is 25 minutes.
       - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
+        if: env.REUSE_WEB_RUN == ''
         with:
           key: ipad-web
           cache-on-failure: true
       - name: Install trunk
+        if: env.REUSE_WEB_RUN == ''
         env:
           TRUNK_VERSION: v0.21.14
           TRUNK_SHA256: f2b4680cd239693a646a2795e4633c625328d7b2a044fbe749fa3a2fe9e7036b
@@ -63,12 +74,22 @@ jobs:
           tar -xzf "$archive" -C "$HOME/.local/bin"
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Give the interface the 3dfusion Studio name and mark
+        if: env.REUSE_WEB_RUN == ''
         # On this runner's checkout only: the fork's sources stay the same as SolidCraft's.
         run: python3 packaging/ios/rebrand.py
       - name: Build the browser app
+        if: env.REUSE_WEB_RUN == ''
         working-directory: apps/solidcraft-web
         # Without usage-stats: a renamed build must not report to SolidCraft's statistics service.
         run: trunk build --release --public-url ./ --no-default-features --features profile,mesh-convert,cadir,solidcore
+      - name: Reuse an earlier run's browser build
+        if: env.REUSE_WEB_RUN != ''
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ipad-web
+          path: dist/web
+          run-id: ${{ env.REUSE_WEB_RUN }}
+          github-token: ${{ github.token }}
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: ipad-web
@@ -79,7 +100,8 @@ jobs:
   ipad:
     name: iPad app
     needs: web
-    runs-on: macos-15
+    # The Intel pool: the arm64 Mac runners were out of capacity (two jobs cancelled unstarted).
+    runs-on: macos-15-intel
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
