@@ -103,6 +103,14 @@ jobs:
     # The Intel pool: the arm64 Mac runners were out of capacity (two jobs cancelled unstarted).
     runs-on: macos-15-intel
     timeout-minutes: 45
+    env:
+      # Set as repository secrets to sign and upload to TestFlight; without them the job stops
+      # at the unsigned build. The identifier and team are secrets too, to keep them out of a
+      # public fork's files and logs.
+      STUDIO_BUNDLE_ID: ${{ secrets.APPLE_BUNDLE_ID || inputs.bundle_id }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
@@ -112,9 +120,12 @@ jobs:
       - name: Install XcodeGen
         run: command -v xcodegen >/dev/null || brew install xcodegen
       - name: Build
-        env:
-          STUDIO_BUNDLE_ID: ${{ inputs.bundle_id }}
         run: bash packaging/ios/build.sh --skip-web
+      - name: Sign and upload to TestFlight
+        if: env.ASC_KEY_ID != ''
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: bash packaging/ios/testflight.sh
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: 3dfusion-studio-ipad
