@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>collision_auto</title>
+<path d="M 12 50 L 12 24 L 26 24 L 26 36 L 44 36 L 44 50 Z" fill="#b8c3cf"/>
+<path d="M 6 56 L 6 18 L 30 18 L 50 34 L 50 56 Z" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4.5"/>
+<path d="M 48 3 L 45.36 11.36 L 37 14 L 45.36 16.64 L 48 25 L 50.64 16.64 L 59 14 L 50.64 11.36 Z" fill="#236ead"/>
+</svg>

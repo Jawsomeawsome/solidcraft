@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>axis_two_points</title>
+<path d="M 5 55 L 59 9" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 4.5 1 4.5"/>
+<circle cx="18" cy="44" r="7.6" fill="#ffffff"/>
+<circle cx="18" cy="44" r="6" fill="#236ead"/>
+<circle cx="46" cy="20" r="7.6" fill="#ffffff"/>
+<circle cx="46" cy="20" r="6" fill="#236ead"/>
+</svg>

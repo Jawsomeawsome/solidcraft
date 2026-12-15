@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_end_rounded</title>
+<path d="M 4 20 L 46 20 A 12 12 0 0 1 46 44 L 4 44 Z" fill="currentColor"/>
+<path d="M 9.04 45.24 A 15 15 0 0 0 17 32 A 15 15 0 0 0 9.04 18.76" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 20.04 45.24 A 15 15 0 0 0 28 32 A 15 15 0 0 0 20.04 18.76" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31.04 45.24 A 15 15 0 0 0 39 32 A 15 15 0 0 0 31.04 18.76" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 42.04 45.24 A 15 15 0 0 0 50 32 A 15 15 0 0 0 42.04 18.76" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

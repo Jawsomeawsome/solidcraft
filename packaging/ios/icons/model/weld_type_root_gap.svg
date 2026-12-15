@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_type_root_gap</title>
+<path d="M 4 12 L 19 12 L 27 38 L 4 38 Z" fill="#b8c3cf"/>
+<path d="M 60 12 L 45 12 L 37 38 L 60 38 Z" fill="#b8c3cf"/>
+<path d="M 27 43 L 27 57" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 37 43 L 37 57" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 6 50 L 18.7 50" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 25 50 L 16 45.05 L 16 54.95 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 58 50 L 45.3 50" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 39 50 L 48 54.95 L 48 45.05 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

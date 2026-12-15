@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>construction_line_bisector</title>
+<path d="M 58 54 L 8 54 L 25.1 7" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 8 54 L 56 20.4" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6.5"/>
+</svg>

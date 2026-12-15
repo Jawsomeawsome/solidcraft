@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>constraint_mate</title>
+<path d="M 8 12 L 28 12 A 3 3 0 0 1 31 15 L 31 49 A 3 3 0 0 1 28 52 L 8 52 A 3 3 0 0 1 5 49 L 5 15 A 3 3 0 0 1 8 12 Z" fill="#b8c3cf"/>
+<path d="M 36 12 L 56 12 A 3 3 0 0 1 59 15 L 59 49 A 3 3 0 0 1 56 52 L 36 52 A 3 3 0 0 1 33 49 L 33 15 A 3 3 0 0 1 36 12 Z" fill="#328bd3"/>
+<path d="M 9 32 L 21.4 32" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 27 32 L 19 27.6 L 19 36.4 Z" fill="#ffffff" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 55 32 L 42.6 32" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 37 32 L 45 36.4 L 45 27.6 Z" fill="#ffffff" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

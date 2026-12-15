@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>axis_edge</title>
+<path d="M 7 24 L 19 12 L 53 12 L 41 24 Z" fill="#e2e8ef"/>
+<path d="M 41 24 L 53 12 L 53 40 L 41 52 Z" fill="#8e9faf"/>
+<path d="M 7 24 L 41 24 L 41 52 L 7 52 Z" fill="#b8c3cf"/>
+<path d="M 41 3 L 41 61" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 4.5 1 4.5"/>
+<path d="M 41 24 L 41 52" fill="none" stroke="#236ead" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

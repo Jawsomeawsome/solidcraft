@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>fit</title>
+<path d="M 7 21 L 7 7 L 21 7" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 57 21 L 57 7 L 43 7" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 7 43 L 7 57 L 21 57" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 57 43 L 57 57 L 43 57" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 25 22 L 39 22 A 3 3 0 0 1 42 25 L 42 39 A 3 3 0 0 1 39 42 L 25 42 A 3 3 0 0 1 22 39 L 22 25 A 3 3 0 0 1 25 22 Z" fill="currentColor"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>copy</title>
+<path d="M 12 6 L 36 6 A 4 4 0 0 1 40 10 L 40 40 A 4 4 0 0 1 36 44 L 12 44 A 4 4 0 0 1 8 40 L 8 10 A 4 4 0 0 1 12 6 Z" fill="#8e9faf"/>
+<path d="M 26 18 L 52 18 A 4 4 0 0 1 56 22 L 56 54 A 4 4 0 0 1 52 58 L 26 58 A 4 4 0 0 1 22 54 L 22 22 A 4 4 0 0 1 26 18 Z" fill="#ffffff" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26 18 L 52 18 A 4 4 0 0 1 56 22 L 56 54 A 4 4 0 0 1 52 58 L 26 58 A 4 4 0 0 1 22 54 L 22 22 A 4 4 0 0 1 26 18 Z" fill="#328bd3"/>
+</svg>

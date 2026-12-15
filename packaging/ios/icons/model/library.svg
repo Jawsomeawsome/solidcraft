@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>library</title>
+<path d="M 9 12 L 17 12 A 2 2 0 0 1 19 14 L 19 50 A 2 2 0 0 1 17 52 L 9 52 A 2 2 0 0 1 7 50 L 7 14 A 2 2 0 0 1 9 12 Z" fill="#b8c3cf"/>
+<path d="M 23 6 L 31 6 A 2 2 0 0 1 33 8 L 33 50 A 2 2 0 0 1 31 52 L 23 52 A 2 2 0 0 1 21 50 L 21 8 A 2 2 0 0 1 23 6 Z" fill="#328bd3"/>
+<path d="M 37 16 L 48 12 L 58 48 L 47 52 Z" fill="#8e9faf"/>
+<path d="M 6 52 L 58 52 A 2 2 0 0 1 60 54 L 60 56 A 2 2 0 0 1 58 58 L 6 58 A 2 2 0 0 1 4 56 L 4 54 A 2 2 0 0 1 6 52 Z" fill="#8e9faf"/>
+</svg>

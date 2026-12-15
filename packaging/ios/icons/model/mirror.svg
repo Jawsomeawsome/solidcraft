@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>mirror</title>
+<path d="M 32 4 L 32 60" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 4.5 1 4.5"/>
+<path d="M 26 14 L 26 50 L 6 50 Z" fill="#b8c3cf"/>
+<path d="M 38 14 L 38 50 L 58 50 Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

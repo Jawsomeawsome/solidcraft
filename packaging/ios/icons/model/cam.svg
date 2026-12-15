@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>cam</title>
+<path d="M 12.68 51 A 20 14 -30 1 0 47.32 31 A 20 14 -30 1 0 12.68 51 Z" fill="#b8c3cf"/>
+<circle cx="25" cy="44" r="4" fill="#34465b"/>
+<path d="M 20 18 L 42 18 A 2 2 0 0 1 44 20 L 44 23 A 2 2 0 0 1 42 25 L 20 25 A 2 2 0 0 1 18 23 L 18 20 A 2 2 0 0 1 20 18 Z" fill="#328bd3"/>
+<path d="M 29 4 L 33 4 A 2 2 0 0 1 35 6 L 35 18 A 2 2 0 0 1 33 20 L 29 20 A 2 2 0 0 1 27 18 L 27 6 A 2 2 0 0 1 29 4 Z" fill="#328bd3"/>
+</svg>

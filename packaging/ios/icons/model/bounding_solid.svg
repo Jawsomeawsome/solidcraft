@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>bounding_solid</title>
+<path d="M 7 13 L 57 13 L 57 51 L 7 51 Z" fill="#b9ddf8"/>
+<path d="M 10 48 L 10 16 L 25 16 L 25 33 L 54 33 L 54 48 Z" fill="#8e9faf"/>
+<path d="M 7 13 L 57 13 L 57 51 L 7 51 Z" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4.5"/>
+</svg>

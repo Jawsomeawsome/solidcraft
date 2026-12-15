@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_type_fusion_seam</title>
+<path d="M 5 26 L 15 16 L 59 16 L 49 26 Z" fill="#e2e8ef"/>
+<path d="M 49 26 L 59 16 L 59 29 L 49 39 Z" fill="#8e9faf"/>
+<path d="M 5 26 L 49 26 L 49 39 L 5 39 Z" fill="#b8c3cf"/>
+<path d="M 5 39 L 49 39 L 49 52 L 5 52 Z" fill="#8e9faf"/>
+<path d="M 49 39 L 59 29 L 59 42 L 49 52 Z" fill="#6f879c"/>
+<path d="M 20 26 L 34 26 L 44 16 L 30 16 Z" fill="#236ead"/>
+<path d="M 20 26 L 34 26 L 30 44 Q 27 48 24 44 Z" fill="#328bd3"/>
+</svg>

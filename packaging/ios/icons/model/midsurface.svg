@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>midsurface</title>
+<path d="M 5 22 L 15 12 L 59 12 L 49 22 Z" fill="#e2e8ef"/>
+<path d="M 49 22 L 59 12 L 59 42 L 49 52 Z" fill="#8e9faf"/>
+<path d="M 5 22 L 49 22 L 49 52 L 5 52 Z" fill="#b8c3cf"/>
+<path d="M 5 37 L 49 37 L 59 27" fill="none" stroke="#ffffff" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 5 37 L 49 37 L 59 27" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>curvature_comb</title>
+<path d="M 9 50 L 5 38" fill="none" stroke="#328bd3" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 20 43 L 16 23" fill="none" stroke="#328bd3" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 40 L 32 8" fill="none" stroke="#328bd3" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 44 43 L 48 23" fill="none" stroke="#328bd3" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 55 50 L 59 38" fill="none" stroke="#328bd3" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 5 53 C 7.5 51.33 15.5 45.17 20 43 C 24.5 40.83 28 40 32 40 C 36 40 39.5 40.83 44 43 C 48.5 45.17 56.5 51.33 59 53" fill="none" stroke="#236ead" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

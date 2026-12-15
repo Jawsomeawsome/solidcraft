@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_pick_up</title>
+<path d="M 38 26 L 19 45" fill="none" stroke="#b8c3cf" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 19 45 L 13 51" fill="none" stroke="#236ead" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 33 17 L 47 31" fill="none" stroke="#8e9faf" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 42 22 L 50 14" fill="none" stroke="#8e9faf" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="8.5" cy="55.5" r="4" fill="#328bd3"/>
+</svg>

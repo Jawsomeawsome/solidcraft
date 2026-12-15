@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>constraint_distance</title>
+<path d="M 7 11 L 13 11 A 3 3 0 0 1 16 14 L 16 50 A 3 3 0 0 1 13 53 L 7 53 A 3 3 0 0 1 4 50 L 4 14 A 3 3 0 0 1 7 11 Z" fill="#b8c3cf"/>
+<path d="M 51 11 L 57 11 A 3 3 0 0 1 60 14 L 60 50 A 3 3 0 0 1 57 53 L 51 53 A 3 3 0 0 1 48 50 L 48 14 A 3 3 0 0 1 51 11 Z" fill="#328bd3"/>
+<path d="M 24.6 32 L 39.4 32" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 45 32 L 37 27.6 L 37 36.4 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 19 32 L 27 36.4 L 27 27.6 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

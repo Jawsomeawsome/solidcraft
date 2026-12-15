@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>section</title>
+<path d="M 36 6 A 26 26 0 0 0 10 32 A 26 26 0 0 0 36 58 Z" fill="#b8c3cf"/>
+<path d="M 36 5 L 36 59" fill="none" stroke="#236ead" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

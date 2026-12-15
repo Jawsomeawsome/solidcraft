@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>revert</title>
+<path d="M 8 28 L 24 28 A 3 3 0 0 1 27 31 L 27 51 A 3 3 0 0 1 24 54 L 8 54 A 3 3 0 0 1 5 51 L 5 31 A 3 3 0 0 1 8 28 Z" fill="#328bd3"/>
+<path d="M 41 29 L 55 29 A 3 3 0 0 1 58 32 L 58 50 A 3 3 0 0 1 55 53 L 41 53 A 3 3 0 0 1 38 50 L 38 32 A 3 3 0 0 1 41 29 Z" fill="none" stroke="#6f879c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4.5"/>
+<path d="M 47.41 21.24 A 17 16 0 0 0 35.86 12.42 A 17 16 0 0 0 21.36 15.52" fill="none" stroke="#ffffff" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 47.41 21.24 A 17 16 0 0 0 35.86 12.42 A 17 16 0 0 0 21.36 15.52" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 17.28 20 L 27 16.68 L 19.68 10.01 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

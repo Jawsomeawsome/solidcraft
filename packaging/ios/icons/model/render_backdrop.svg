@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_backdrop</title>
+<path d="M 6 9 A 4 4 0 0 1 10 5 L 54 5 A 4 4 0 0 1 58 9 L 58 40 L 6 40 Z" fill="#b9ddf8"/>
+<path d="M 6 36 Q 32 48 58 36 L 58 55 A 4 4 0 0 1 54 59 L 10 59 A 4 4 0 0 1 6 55 Z" fill="#328bd3"/>
+<circle cx="32" cy="36" r="12" fill="#b8c3cf"/>
+</svg>

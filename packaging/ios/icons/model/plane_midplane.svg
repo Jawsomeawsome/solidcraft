@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>plane_midplane</title>
+<path d="M 17 5 L 57 5 L 47 18 L 7 18 Z" fill="#b8c3cf"/>
+<path d="M 17 46 L 57 46 L 47 59 L 7 59 Z" fill="#b8c3cf"/>
+<path d="M 17 25.5 L 57 25.5 L 47 38.5 L 7 38.5 Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>curvature_map</title>
+<defs><clipPath id="c0"><path d="M 5 50 Q 8 20 28 9 Q 48 5 59 14 Q 58 42 42 54 Q 22 60 5 50 Z"/></clipPath></defs>
+<g clip-path="url(#c0)">
+<path d="M 4 4 L 60 4 L 60 60 L 4 60 Z" fill="#b9ddf8"/>
+<path d="M 15 30 A 21 18 0 1 0 57 30 A 21 18 0 1 0 15 30 Z" fill="#328bd3"/>
+<path d="M 25 28 A 13 11 0 1 0 51 28 A 13 11 0 1 0 25 28 Z" fill="#236ead"/>
+<path d="M 34 27 A 6 5 0 1 0 46 27 A 6 5 0 1 0 34 27 Z" fill="#f1d2af"/>
+</g>
+</svg>

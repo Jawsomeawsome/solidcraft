@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>plane_tangent</title>
+<path d="M 5 18 L 5 52 A 16 5.76 0 0 0 37 52 L 37 18 Z" fill="#b8c3cf"/>
+<path d="M 5 18 A 16 5.76 0 1 0 37 18 A 16 5.76 0 1 0 5 18 Z" fill="#e2e8ef"/>
+<path d="M 37 58 L 37 22 L 57 6 L 57 42 Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_fit_product</title>
+<path d="M 19 27 L 26 20 L 46 20 L 39 27 Z" fill="#e2e8ef"/>
+<path d="M 39 27 L 46 20 L 46 40 L 39 47 Z" fill="#8e9faf"/>
+<path d="M 19 27 L 39 27 L 39 47 L 19 47 Z" fill="#b8c3cf"/>
+<path d="M 19 6 L 6 6 L 6 19" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 45 6 L 58 6 L 58 19" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 19 58 L 6 58 L 6 45" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 45 58 L 58 58 L 58 45" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

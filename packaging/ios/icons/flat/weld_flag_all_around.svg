@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_flag_all_around</title>
+<path d="M 22 32 L 59 32" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 22 32 L 9.77 51.1" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 6 57 L 16.02 51.54 L 6.76 45.61 Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 39 32 L 39 14 L 57 32 Z" fill="currentColor"/>
+<circle cx="22" cy="32" r="11.5" fill="#ffffff"/>
+<circle cx="22" cy="32" r="8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

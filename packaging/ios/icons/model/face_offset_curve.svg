@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>face_offset_curve</title>
+<path d="M 11 8 L 53 8 A 6 6 0 0 1 59 14 L 59 50 A 6 6 0 0 1 53 56 L 11 56 A 6 6 0 0 1 5 50 L 5 14 A 6 6 0 0 1 11 8 Z" fill="#b8c3cf"/>
+<path d="M 11 34 C 13.17 31.67 19.5 22 24 20 C 28.5 18 33.17 23 38 22 C 42.83 21 50.5 15.33 53 14" fill="none" stroke="#34465b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 11 50 C 13.33 47.67 20.33 38 25 36 C 29.67 34 34.33 39 39 38 C 43.67 37 50.67 31.33 53 30" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

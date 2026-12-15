@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>prefs_graphics</title>
+<path d="M 11 10 L 53 10 A 5 5 0 0 1 58 15 L 58 49 A 5 5 0 0 1 53 54 L 11 54 A 5 5 0 0 1 6 49 L 6 15 A 5 5 0 0 1 11 10 Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 12 48 L 25 29 L 34 41 L 41 33 L 52 48 Z" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44" cy="22" r="5" fill="currentColor"/>
+</svg>

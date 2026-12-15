@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_convert</title>
+<path d="M 4 52 L 4 26 L 26 52 Z" fill="#8e9faf"/>
+<path d="M 38 52 L 38 26 L 60 52 Z" fill="#328bd3"/>
+<path d="M 14 14 L 41 14" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 14 L 38 8.5 L 38 19.5 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

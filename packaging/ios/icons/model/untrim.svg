@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>untrim</title>
+<path d="M 14 13 L 60 13 L 50 51 L 4 51 Z" fill="#b8c3cf"/>
+<path d="M 19 32 A 13 9 0 1 0 45 32 A 13 9 0 1 0 19 32 Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+</svg>

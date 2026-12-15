@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>intersection_curve</title>
+<path d="M 14 38 L 50 38 L 50 59 L 14 59 Z" fill="#8e9faf"/>
+<path d="M 18 28 L 60 28 L 46 48 L 4 48 Z" fill="#b8c3cf"/>
+<path d="M 14 6 L 50 6 L 50 38 L 14 38 Z" fill="#8e9faf"/>
+<path d="M 14 38 L 50 38" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

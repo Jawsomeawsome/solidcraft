@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>sheet_rules</title>
+<path d="M 14 5 L 43 5 L 53 15 L 53 56 A 3 3 0 0 1 50 59 L 14 59 A 3 3 0 0 1 11 56 L 11 8 A 3 3 0 0 1 14 5 Z" fill="#b8c3cf"/>
+<path d="M 43 5 L 53 15 L 43 15 Z" fill="#8e9faf"/>
+<path d="M 21 15 L 21 30 L 37 30" fill="none" stroke="#236ead" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 21 41 L 43 41" fill="none" stroke="#34465b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 21 50 L 43 50" fill="none" stroke="#34465b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

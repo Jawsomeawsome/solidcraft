@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>delete</title>
+<path d="M 19 18 L 45 18 A 5 5 0 0 1 50 23 L 50 53 A 5 5 0 0 1 45 58 L 19 58 A 5 5 0 0 1 14 53 L 14 23 A 5 5 0 0 1 19 18 Z" fill="#b8c3cf"/>
+<path d="M 11 10 L 53 10 A 3 3 0 0 1 56 13 L 56 15 A 3 3 0 0 1 53 18 L 11 18 A 3 3 0 0 1 8 15 L 8 13 A 3 3 0 0 1 11 10 Z" fill="#8e9faf"/>
+<path d="M 28 4 L 36 4 A 3 3 0 0 1 39 7 L 39 9 A 3 3 0 0 1 36 12 L 28 12 A 3 3 0 0 1 25 9 L 25 7 A 3 3 0 0 1 28 4 Z" fill="#8e9faf"/>
+<path d="M 24 27 L 24 49" fill="none" stroke="#236ead" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 27 L 32 49" fill="none" stroke="#236ead" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 40 27 L 40 49" fill="none" stroke="#236ead" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

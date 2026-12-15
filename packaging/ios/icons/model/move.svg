@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>move</title>
+<path d="M 32 32 L 32 11.3" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 5 L 27.05 14 L 36.95 14 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 32 L 32 52.7" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 59 L 36.95 50 L 27.05 50 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 32 L 11.3 32" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 5 32 L 14 36.95 L 14 27.05 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 32 L 52.7 32" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 59 32 L 50 27.05 L 50 36.95 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 28 25 L 36 25 A 3 3 0 0 1 39 28 L 39 36 A 3 3 0 0 1 36 39 L 28 39 A 3 3 0 0 1 25 36 L 25 28 A 3 3 0 0 1 28 25 Z" fill="#8e9faf"/>
+</svg>

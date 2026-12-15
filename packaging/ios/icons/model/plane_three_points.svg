@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>plane_three_points</title>
+<path d="M 19 16 L 59 16 L 45 48 L 5 48 Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="24" cy="23" r="6" fill="#ffffff"/>
+<circle cx="24" cy="23" r="4.6" fill="#6f879c"/>
+<circle cx="49" cy="26" r="6" fill="#ffffff"/>
+<circle cx="49" cy="26" r="4.6" fill="#6f879c"/>
+<circle cx="18" cy="42" r="6" fill="#ffffff"/>
+<circle cx="18" cy="42" r="4.6" fill="#6f879c"/>
+</svg>

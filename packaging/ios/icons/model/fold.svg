@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>fold</title>
+<path d="M 4 14 L 29 14 L 29 54 L 4 54 Z" fill="#b8c3cf"/>
+<path d="M 29 14 L 48 5 L 48 45 L 29 54 Z" fill="#328bd3"/>
+<path d="M 29 5 L 29 60" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4.5"/>
+<path d="M 57 44 L 57 20.3" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 57 14 L 52.05 23 L 61.95 23 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

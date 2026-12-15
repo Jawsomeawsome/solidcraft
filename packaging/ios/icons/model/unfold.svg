@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>unfold</title>
+<path d="M 4 42 L 32 42 L 32 53 L 4 53 Z" fill="#b8c3cf"/>
+<path d="M 32 42 L 60 42 L 60 53 L 32 53 Z" fill="#328bd3"/>
+<path d="M 27 37 L 27 9" fill="none" stroke="#6f879c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4.5"/>
+<path d="M 39.73 18.22 A 25 25 0 0 1 46.97 21.98 A 25 25 0 0 1 52.62 27.86" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 55.49 33.45 L 55.78 23.18 L 46.97 27.71 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

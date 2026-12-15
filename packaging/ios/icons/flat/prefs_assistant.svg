@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>prefs_assistant</title>
+<path d="M 16 7 L 48 7 A 10 10 0 0 1 58 17 L 58 33 A 10 10 0 0 1 48 43 L 31 43 L 16 57 L 18 43 L 16 43 A 10 10 0 0 1 6 33 L 6 17 A 10 10 0 0 1 16 7 Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 13 Q 33.68 23.32 44 25 Q 33.68 26.68 32 37 Q 30.32 26.68 20 25 Q 30.32 23.32 32 13 Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

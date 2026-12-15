@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>constraint_tangent</title>
+<path d="M 7 45 L 57 45 A 2 2 0 0 1 59 47 L 59 55 A 2 2 0 0 1 57 57 L 7 57 A 2 2 0 0 1 5 55 L 5 47 A 2 2 0 0 1 7 45 Z" fill="#b8c3cf"/>
+<circle cx="32" cy="25" r="19" fill="#328bd3"/>
+<circle cx="32" cy="44.5" r="5.4" fill="#ffffff"/>
+<circle cx="32" cy="44.5" r="4" fill="#236ead"/>
+</svg>

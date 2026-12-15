@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>constraint_concentric</title>
+<path d="M 6 32 A 26 26 0 1 0 58 32 A 26 26 0 1 0 6 32 Z M 17 32 A 15 15 0 1 0 47 32 A 15 15 0 1 0 17 32 Z" fill="#b8c3cf" fill-rule="evenodd"/>
+<circle cx="32" cy="32" r="10.5" fill="#328bd3"/>
+</svg>

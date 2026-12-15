@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>rename</title>
+<path d="M 9 17 L 55 17 A 5 5 0 0 1 60 22 L 60 42 A 5 5 0 0 1 55 47 L 9 47 A 5 5 0 0 1 4 42 L 4 22 A 5 5 0 0 1 9 17 Z" fill="#b8c3cf"/>
+<path d="M 12 40 L 17.33 24 L 22.67 40" fill="none" stroke="#34465b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 14.13 34.67 L 20.53 34.67" fill="none" stroke="#34465b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 41 9 L 41 55" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 41 9 L 41 55" fill="none" stroke="#236ead" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 35 8 L 47 8" fill="none" stroke="#236ead" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 35 56 L 47 56" fill="none" stroke="#236ead" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

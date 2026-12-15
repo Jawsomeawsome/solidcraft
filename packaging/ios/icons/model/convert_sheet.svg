@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>convert_sheet</title>
+<path d="M 3 28 L 9 22 L 27 22 L 21 28 Z" fill="#e2e8ef"/>
+<path d="M 21 28 L 27 22 L 27 42 L 21 48 Z" fill="#8e9faf"/>
+<path d="M 3 28 L 21 28 L 21 48 L 3 48 Z" fill="#b8c3cf"/>
+<path d="M 29 36 L 35.4 36" fill="none" stroke="#236ead" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 41 36 L 33 31.6 L 33 40.4 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 44 14 L 50 14 L 50 46 L 61 46 L 61 52 L 52 52 A 8 8 0 0 1 44 44 Z" fill="#328bd3"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>construction_line_parallel</title>
+<path d="M 8 42 L 36 10" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 21 59 L 58 16.7" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6.5"/>
+<circle cx="39.5" cy="37.9" r="5.9" fill="#ffffff"/>
+<circle cx="39.5" cy="37.9" r="4.4" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

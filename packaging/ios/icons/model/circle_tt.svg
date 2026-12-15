@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>circle_tt</title>
+<path d="M 7 6 L 7 57 L 58 57" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="32" cy="32" r="20.8" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="9.1" cy="32" r="4.6" fill="#ffffff"/>
+<circle cx="9.1" cy="32" r="3.4" fill="#236ead"/>
+<circle cx="32" cy="54.9" r="4.6" fill="#ffffff"/>
+<circle cx="32" cy="54.9" r="3.4" fill="#236ead"/>
+</svg>

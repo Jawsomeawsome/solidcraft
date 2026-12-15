@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_appearance</title>
+<path d="M 12 55 A 20 4.5 0 1 0 52 55 A 20 4.5 0 1 0 12 55 Z" fill="#8e9faf"/>
+<circle cx="32" cy="29" r="24" fill="#328bd3"/>
+<circle cx="23.36" cy="20.36" r="5.76" fill="#b9ddf8"/>
+</svg>

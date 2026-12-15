@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_solo_light</title>
+<path d="M 8.93 43.9 L 11.07 43.9 A 2.5 2.5 0 0 1 13.57 46.4 L 13.57 48.23 A 2.5 2.5 0 0 1 11.07 50.73 L 8.93 50.73 A 2.5 2.5 0 0 1 6.42 48.23 L 6.42 46.4 A 2.5 2.5 0 0 1 8.93 43.9 Z" fill="#8e9faf"/>
+<circle cx="10" cy="40" r="6.5" fill="#b8c3cf"/>
+<path d="M 52.92 43.9 L 55.07 43.9 A 2.5 2.5 0 0 1 57.57 46.4 L 57.57 48.23 A 2.5 2.5 0 0 1 55.07 50.73 L 52.92 50.73 A 2.5 2.5 0 0 1 50.42 48.23 L 50.42 46.4 A 2.5 2.5 0 0 1 52.92 43.9 Z" fill="#8e9faf"/>
+<circle cx="54" cy="40" r="6.5" fill="#b8c3cf"/>
+<path d="M 28.45 38.6 L 35.55 38.6 A 2.5 2.5 0 0 1 38.05 41.1 L 38.05 47.65 A 2.5 2.5 0 0 1 35.55 50.15 L 28.45 50.15 A 2.5 2.5 0 0 1 25.95 47.65 L 25.95 41.1 A 2.5 2.5 0 0 1 28.45 38.6 Z" fill="#8e9faf"/>
+<circle cx="32" cy="32" r="11" fill="#328bd3"/>
+<path d="M 44.64 21.39 L 49.62 17.22" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 15.5 L 32 9" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 19.36 21.39 L 14.38 17.22" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

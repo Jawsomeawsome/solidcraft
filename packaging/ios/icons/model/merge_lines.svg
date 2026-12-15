@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>merge_lines</title>
+<path d="M 8 13 L 56 13" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="8" cy="13" r="6" fill="#ffffff"/>
+<circle cx="8" cy="13" r="4.6" fill="currentColor"/>
+<circle cx="32" cy="13" r="6" fill="#ffffff"/>
+<circle cx="32" cy="13" r="4.6" fill="currentColor"/>
+<circle cx="56" cy="13" r="6" fill="#ffffff"/>
+<circle cx="56" cy="13" r="4.6" fill="currentColor"/>
+<path d="M 32 23 L 32 34.4" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 40 L 36.4 32 L 27.6 32 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 8 51 L 56 51" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="8" cy="51" r="5.9" fill="#ffffff"/>
+<circle cx="8" cy="51" r="4.4" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="56" cy="51" r="5.9" fill="#ffffff"/>
+<circle cx="56" cy="51" r="4.4" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

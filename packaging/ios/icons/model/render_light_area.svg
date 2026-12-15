@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_light_area</title>
+<path d="M 8.5 7 L 55.5 7 A 2.5 2.5 0 0 1 58 9.5 L 58 13.5 A 2.5 2.5 0 0 1 55.5 16 L 8.5 16 A 2.5 2.5 0 0 1 6 13.5 L 6 9.5 A 2.5 2.5 0 0 1 8.5 7 Z" fill="#8e9faf"/>
+<path d="M 10 16 L 54 16 L 54 23 L 10 23 Z" fill="#328bd3"/>
+<path d="M 14 31 L 9 55" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26 31 L 24 55" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 38 31 L 40 55" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 50 31 L 55 55" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

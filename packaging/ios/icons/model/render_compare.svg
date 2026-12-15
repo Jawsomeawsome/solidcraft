@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_compare</title>
+<defs><clipPath id="c0"><path d="M 9 11 L 55 11 A 5 5 0 0 1 60 16 L 60 48 A 5 5 0 0 1 55 53 L 9 53 A 5 5 0 0 1 4 48 L 4 16 A 5 5 0 0 1 9 11 Z"/></clipPath></defs>
+<g clip-path="url(#c0)">
+<path d="M 4 11 L 32 11 L 32 53 L 4 53 Z" fill="#b8c3cf"/>
+<path d="M 32 11 L 60 11 L 60 53 L 32 53 Z" fill="#b9ddf8"/>
+<path d="M 4 53 L 4 46 L 19 30 L 30 42 L 32 39.7 L 32 53 Z" fill="#8e9faf"/>
+<path d="M 32 53 L 32 39.7 L 44 26 L 60 46 L 60 53 Z" fill="#328bd3"/>
+</g>
+<path d="M 32 5 L 32 59" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 5 L 32 59" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="32" cy="32" r="6.7" fill="#ffffff"/>
+<circle cx="32" cy="32" r="5.5" fill="currentColor"/>
+</svg>

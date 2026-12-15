@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>prefs_sketch</title>
+<path d="M 10 53 L 10 12 L 36 12 A 18 18 0 0 1 54 30 L 54 53 Z" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="10" cy="53" r="8" fill="#ffffff"/>
+<circle cx="10" cy="53" r="5.6" fill="currentColor"/>
+<circle cx="10" cy="12" r="8" fill="#ffffff"/>
+<circle cx="10" cy="12" r="5.6" fill="currentColor"/>
+<circle cx="54" cy="53" r="8" fill="#ffffff"/>
+<circle cx="54" cy="53" r="5.6" fill="currentColor"/>
+</svg>

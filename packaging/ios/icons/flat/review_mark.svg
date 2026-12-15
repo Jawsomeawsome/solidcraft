@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>review_mark</title>
+<path d="M 16 7 L 48 7 A 10 10 0 0 1 58 17 L 58 33 A 10 10 0 0 1 48 43 L 31 43 L 16 57 L 18 43 L 16 43 A 10 10 0 0 1 6 33 L 6 17 A 10 10 0 0 1 16 7 Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 22 25 L 29 32 L 42 18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

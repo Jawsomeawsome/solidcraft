@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>constraint_angle</title>
+<path d="M 8 46 L 56 46 A 2 2 0 0 1 58 48 L 58 55 A 2 2 0 0 1 56 57 L 8 57 A 2 2 0 0 1 6 55 L 6 48 A 2 2 0 0 1 8 46 Z" fill="#b8c3cf"/>
+<path d="M 10 45 L 48.3 12.86 L 41.23 4.43 L 2.93 36.57 Z" fill="#328bd3"/>
+<path d="M 49.39 38.04 A 40 40 0 0 0 47.59 31.32 A 40 40 0 0 0 44.65 25.01" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 41.95 20.93 L 42.6 28.89 L 49.02 24.64 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 49.95 42.91 L 52.98 35.52 L 45.33 36.39 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

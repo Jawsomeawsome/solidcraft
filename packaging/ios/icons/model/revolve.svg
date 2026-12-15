@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>revolve</title>
+<path d="M 32 24 L 44 24 L 52 38 L 44 58 L 32 58 Z" fill="#328bd3"/>
+<path d="M 32 24 L 20 24 L 12 38 L 20 58 L 32 58 Z" fill="#b9ddf8"/>
+<path d="M 32 16 L 32 61" fill="none" stroke="#6f879c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 4.5 1 4.5"/>
+<path d="M 48.45 17 A 19 8 0 0 0 34.32 5.06 A 19 8 0 0 0 13.74 15.21" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 16.44 17.59 L 12.96 7.92 L 6.41 15.34 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

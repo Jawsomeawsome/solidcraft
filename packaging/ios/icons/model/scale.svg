@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>scale</title>
+<path d="M 10 6 L 54 6 A 4 4 0 0 1 58 10 L 58 54 A 4 4 0 0 1 54 58 L 10 58 A 4 4 0 0 1 6 54 L 6 10 A 4 4 0 0 1 10 6 Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 9 34 L 27 34 A 3 3 0 0 1 30 37 L 30 55 A 3 3 0 0 1 27 58 L 9 58 A 3 3 0 0 1 6 55 L 6 37 A 3 3 0 0 1 9 34 Z" fill="#b8c3cf"/>
+<path d="M 30 34 L 51 13" fill="none" stroke="#ffffff" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 30 34 L 46.55 17.45" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 51 13 L 41.14 15.86 L 48.14 22.86 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

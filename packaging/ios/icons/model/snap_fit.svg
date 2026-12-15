@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>snap_fit</title>
+<path d="M 5 48 L 59 48 L 59 58 L 5 58 Z" fill="#b8c3cf"/>
+<path d="M 49 24 L 59 24 L 59 48 L 49 48 Z" fill="#b8c3cf"/>
+<path d="M 36 24 L 49 24 L 49 33 L 36 33 Z" fill="#8e9faf"/>
+<path d="M 20 48 L 20 6 L 29 6 L 42 21 L 29 21 L 29 48 Z" fill="#328bd3"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>plane_angle</title>
+<path d="M 18 36 L 58 36 L 48 52 L 8 52 Z" fill="#b8c3cf"/>
+<path d="M 48 52 L 58 36 L 24 10 L 14 26 Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 8.78 56.68 A 46 46 0 0 1 7 43.99 A 46 46 0 0 1 8.79 31.3" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 10.66 26.03 L 3.84 32.1 L 12.13 35.04 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

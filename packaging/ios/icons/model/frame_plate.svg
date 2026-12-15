@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>frame_plate</title>
+<path d="M 15 42 L 61 42 L 49 59 L 3 59 Z" fill="#328bd3"/>
+<path d="M 8 54.5 A 4 2.4 0 1 0 16 54.5 A 4 2.4 0 1 0 8 54.5 Z" fill="#ffffff"/>
+<path d="M 36 54.5 A 4 2.4 0 1 0 44 54.5 A 4 2.4 0 1 0 36 54.5 Z" fill="#ffffff"/>
+<path d="M 19 46.5 A 4 2.4 0 1 0 27 46.5 A 4 2.4 0 1 0 19 46.5 Z" fill="#ffffff"/>
+<path d="M 47 46.5 A 4 2.4 0 1 0 55 46.5 A 4 2.4 0 1 0 47 46.5 Z" fill="#ffffff"/>
+<path d="M 24 12 L 30 6 L 44 6 L 38 12 Z" fill="#e2e8ef"/>
+<path d="M 38 12 L 44 6 L 44 45 L 38 51 Z" fill="#8e9faf"/>
+<path d="M 24 12 L 38 12 L 38 51 L 24 51 Z" fill="#b8c3cf"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>spun</title>
+<path d="M 20 22 L 44 22 L 52 38 L 44 58 L 20 58 L 12 38 Z" fill="#b8c3cf"/>
+<path d="M 32 22 L 44 22 L 52 38 L 44 58 L 32 58" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 26 L 32 54" fill="none" stroke="#34465b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M 46.72 14 A 17 6 0 0 0 34.05 5.04 A 17 6 0 0 0 15.67 12.67" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 18.07 14.44 L 14.25 6.15 L 9.02 13.23 Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

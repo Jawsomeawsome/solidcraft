@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>as_built</title>
+<path d="M 7 14 L 29 14 A 3 3 0 0 1 32 17 L 32 47 A 3 3 0 0 1 29 50 L 7 50 A 3 3 0 0 1 4 47 L 4 17 A 3 3 0 0 1 7 14 Z" fill="#b8c3cf"/>
+<path d="M 35 14 L 57 14 A 3 3 0 0 1 60 17 L 60 47 A 3 3 0 0 1 57 50 L 35 50 A 3 3 0 0 1 32 47 L 32 17 A 3 3 0 0 1 35 14 Z" fill="#8e9faf"/>
+<circle cx="32" cy="32" r="11.4" fill="#ffffff"/>
+<circle cx="32" cy="32" r="9" fill="#236ead"/>
+</svg>

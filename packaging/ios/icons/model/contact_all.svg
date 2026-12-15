@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>contact_all</title>
+<path d="M 8 10 L 29 10 A 3 3 0 0 1 32 13 L 32 51 A 3 3 0 0 1 29 54 L 8 54 A 3 3 0 0 1 5 51 L 5 13 A 3 3 0 0 1 8 10 Z" fill="#b8c3cf"/>
+<path d="M 35 22 L 56 22 A 3 3 0 0 1 59 25 L 59 51 A 3 3 0 0 1 56 54 L 35 54 A 3 3 0 0 1 32 51 L 32 25 A 3 3 0 0 1 35 22 Z" fill="#8e9faf"/>
+<path d="M 32 24 L 32 52" fill="none" stroke="#ffffff" stroke-width="7.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 24 L 32 52" fill="none" stroke="#236ead" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="48" cy="48" r="12.2" fill="#ffffff"/>
+<circle cx="48" cy="48" r="10" fill="#236ead"/>
+<path d="M 43 48.5 L 46.5 52 L 53 45" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_light_by_highlight</title>
+<circle cx="24" cy="40" r="20" fill="#b8c3cf"/>
+<circle cx="31" cy="32" r="6.5" fill="#b9ddf8"/>
+<circle cx="49" cy="14" r="6" fill="#328bd3"/>
+<path d="M 58.5 14 L 60.5 14" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 49 4.5 L 49 2.5" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 39.5 14 L 37.5 14" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 49 23.5 L 49 25.5" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 44 19 L 33.5 29.5" fill="none" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 44 19 L 36.96 26.04" fill="none" stroke="#236ead" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 33.5 29.5 L 41.17 27.27 L 35.73 21.83 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

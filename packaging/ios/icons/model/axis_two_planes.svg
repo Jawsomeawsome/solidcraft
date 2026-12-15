@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>axis_two_planes</title>
+<path d="M 25 44 L 39 24 L 39 40 L 25 60 Z" fill="#8e9faf"/>
+<path d="M 4 44 L 18 24 L 60 24 L 46 44 Z" fill="#b8c3cf"/>
+<path d="M 25 44 L 25 22 L 39 2 L 39 24 Z" fill="#8e9faf"/>
+<path d="M 16.6 56 L 47.4 12" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 16.6 56 L 47.4 12" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 4.5 1 4.5"/>
+</svg>

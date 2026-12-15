@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>polygon_edge</title>
+<path d="M 57 32 L 44.5 10.35 L 19.5 10.35 L 7 32 L 19.5 53.65 L 44.5 53.65 Z" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="19.5" cy="53.65" r="5.9" fill="#ffffff"/>
+<circle cx="19.5" cy="53.65" r="4.4" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44.5" cy="53.65" r="5.9" fill="#ffffff"/>
+<circle cx="44.5" cy="53.65" r="4.4" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

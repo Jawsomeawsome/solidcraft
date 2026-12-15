@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_execute</title>
+<path d="M 10 10 L 54 10 A 5 5 0 0 1 59 15 L 59 49 A 5 5 0 0 1 54 54 L 10 54 A 5 5 0 0 1 5 49 L 5 15 A 5 5 0 0 1 10 10 Z" fill="#b8c3cf"/>
+<path d="M 25 21 L 25 43 L 44 32 Z" fill="#236ead" stroke="#236ead" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

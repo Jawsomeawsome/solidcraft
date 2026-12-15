@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>split_face</title>
+<path d="M 7 24 L 18 13 L 56 13 L 45 24 Z" fill="#e2e8ef"/>
+<path d="M 45 24 L 56 13 L 56 45 L 45 56 Z" fill="#8e9faf"/>
+<path d="M 7 24 L 45 24 L 45 56 L 7 56 Z" fill="#b8c3cf"/>
+<path d="M 29 24 L 22 40 L 31 56 L 45 56 L 45 24 Z" fill="#b9ddf8"/>
+<path d="M 29 24 L 22 40 L 31 56" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

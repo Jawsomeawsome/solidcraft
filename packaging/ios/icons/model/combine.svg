@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>combine</title>
+<path d="M 10 6 L 36 6 A 4 4 0 0 1 40 10 L 40 36 A 4 4 0 0 1 36 40 L 10 40 A 4 4 0 0 1 6 36 L 6 10 A 4 4 0 0 1 10 6 Z" fill="#328bd3"/>
+<path d="M 22 40 A 18 18 0 1 0 58 40 A 18 18 0 1 0 22 40 Z" fill="#328bd3"/>
+<path d="M 33 40 L 47 40" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 40 33 L 40 47" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

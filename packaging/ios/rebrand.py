@@ -15,7 +15,11 @@ What it changes:
     SolidCraft's own Ko-fi and Discord and still lead there;
   * the name the application bar, the start-up window and the window titles draw;
   * the mark in the application bar (crates/look/src/glyphs.rs), which LICENSE-BRAND covers: a
-    plain three-face block in this build's own colours.
+    plain three-face block in this build's own colours;
+  * the interface icons LICENSE-BRAND covers (the masters in crates/look/icons/design/svg, except
+    those whose row in ATTRIBUTION.md or attribution/pending names another licence): each is
+    replaced by this build's own drawing of the same name from packaging/ios/icons. The drawings
+    are made by packaging/ios/tools/icons/make_icons.py.
 
 Every edit names the text it expects. If upstream has moved it, the run fails and lists what was
 not found, so a build can't quietly keep the old name.
@@ -45,6 +49,51 @@ LITERALS = [
         "brand_mark_styled(p, c, 20.0, [Color32::from_rgb(255, 184, 82), Color32::from_rgb(255, 138, 31), Color32::from_rgb(214, 104, 0)], true);",
     ),
 ]
+
+ICON_DIR = "crates/look/icons/design/svg"
+OWN_ICONS = "packaging/ios/icons"
+BRAND_LICENCE = "LICENSE-BRAND"
+
+
+def brand_icons(root=ROOT):
+    """The icon masters under the brand licence, as `family/name.svg`, sorted.
+
+    A master is under it unless its attribution row names another licence
+    (crates/look/icons/README.md), so a master with no row counts too.
+    """
+    other = set()
+    tables = [root / "ATTRIBUTION.md", *sorted((root / "attribution/pending").glob("*.md"))]
+    for table in tables:
+        for line in table.read_text(encoding="utf-8").splitlines():
+            cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+            if line.startswith("|") and cells[0].startswith(ICON_DIR + "/") and BRAND_LICENCE not in cells[-1]:
+                other.add(cells[0][len(ICON_DIR) + 1 :])
+    masters = sorted(path.relative_to(root / ICON_DIR).as_posix() for path in (root / ICON_DIR).glob("*/*.svg"))
+    return [rel for rel in masters if rel not in other]
+
+
+def own_icons(problems):
+    """This build's drawing for every brand-licensed master, as {file: text}."""
+    out = {}
+    missing = []
+    for rel in brand_icons():
+        own = ROOT / OWN_ICONS / rel
+        if not own.is_file():
+            missing.append(rel)
+            continue
+        text = own.read_text(encoding="utf-8")
+        if text == (ROOT / ICON_DIR / rel).read_text(encoding="utf-8"):
+            problems.append(f"{OWN_ICONS}/{rel} is the same file as SolidCraft's: it has to be this build's own drawing")
+            continue
+        out[f"{ICON_DIR}/{rel}"] = text
+    if missing:
+        shown = ", ".join(missing[:12]) + (f" and {len(missing) - 12} more" if len(missing) > 12 else "")
+        problems.append(
+            f"{len(missing)} brand-licensed icons have no drawing in {OWN_ICONS} ({shown}): "
+            "draw them in packaging/ios/tools/icons and run make_icons.py"
+        )
+    return out
+
 
 MARK_FILE = "crates/look/src/glyphs.rs"
 # The whole function that draws the mark, up to the item after it.
@@ -126,6 +175,9 @@ def main():
     else:
         writes[MARK_FILE] = text
 
+    icons = own_icons(problems)
+    writes.update(icons)
+
     if problems:
         print("error: SolidCraft's sources have moved; packaging/ios/rebrand.py needs updating:", file=sys.stderr)
         for problem in problems:
@@ -136,6 +188,8 @@ def main():
             (ROOT / rel).write_text(text, encoding="utf-8", newline="\n")
     verb = "would rename" if check else "renamed"
     print(f"{verb} {messages} messages in {catalogs} catalogs and {len(LITERALS) + 1} places in the code to {NEW}")
+    verb = "would replace" if check else "replaced"
+    print(f"{verb} all {len(icons)} brand-licensed interface icons with the drawings in {OWN_ICONS}")
     return 0
 
 

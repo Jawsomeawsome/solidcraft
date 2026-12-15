@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>prefs_layout</title>
+<path d="M 11 8 L 53 8 A 5 5 0 0 1 58 13 L 58 51 A 5 5 0 0 1 53 56 L 11 56 A 5 5 0 0 1 6 51 L 6 13 A 5 5 0 0 1 11 8 Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 24 9 L 24 55" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 25 28 L 57 28" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>construction_line_perpendicular</title>
+<path d="M 6 48 L 58 48" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 38 L 42 38 L 42 48" fill="none" stroke="#6f879c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 4 L 32 60" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6.5"/>
+<circle cx="32" cy="18" r="5.9" fill="#ffffff"/>
+<circle cx="32" cy="18" r="4.4" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>drag_scope_joint</title>
+<path d="M 19 9 L 24 4 L 44 4 L 39 9 Z" fill="#e2e8ef"/>
+<path d="M 39 9 L 44 4 L 44 19 L 39 24 Z" fill="#8e9faf"/>
+<path d="M 19 9 L 39 9 L 39 24 L 19 24 Z" fill="#b8c3cf"/>
+<path d="M 6 29 L 11 24 L 31 24 L 26 29 Z" fill="#e2e8ef"/>
+<path d="M 26 29 L 31 24 L 31 39 L 26 44 Z" fill="#8e9faf"/>
+<path d="M 6 29 L 26 29 L 26 44 L 6 44 Z" fill="#b8c3cf"/>
+<path d="M 32 29 L 37 24 L 57 24 L 52 29 Z" fill="#b9ddf8"/>
+<path d="M 52 29 L 57 24 L 57 39 L 52 44 Z" fill="#236ead"/>
+<path d="M 32 29 L 52 29 L 52 44 L 32 44 Z" fill="#328bd3"/>
+<circle cx="29" cy="36.5" r="6" fill="#ffffff"/>
+<circle cx="29" cy="36.5" r="4.6" fill="#236ead"/>
+<path d="M 18.98 53.99 A 26 26 0 0 0 29 56 A 26 26 0 0 0 39.02 53.99" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 43.91 51.3 L 34.78 51.3 L 39.03 59.01 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 14.09 51.3 L 18.97 59.01 L 23.22 51.3 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

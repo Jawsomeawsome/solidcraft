@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>rollback</title>
+<path d="M 6.5 38 L 14.5 38 A 2.5 2.5 0 0 1 17 40.5 L 17 51.5 A 2.5 2.5 0 0 1 14.5 54 L 6.5 54 A 2.5 2.5 0 0 1 4 51.5 L 4 40.5 A 2.5 2.5 0 0 1 6.5 38 Z" fill="#b8c3cf"/>
+<path d="M 22.5 38 L 30.5 38 A 2.5 2.5 0 0 1 33 40.5 L 33 51.5 A 2.5 2.5 0 0 1 30.5 54 L 22.5 54 A 2.5 2.5 0 0 1 20 51.5 L 20 40.5 A 2.5 2.5 0 0 1 22.5 38 Z" fill="#b8c3cf"/>
+<path d="M 48.5 39.3 L 55.5 39.3 A 2.5 2.5 0 0 1 58 41.8 L 58 50.2 A 2.5 2.5 0 0 1 55.5 52.7 L 48.5 52.7 A 2.5 2.5 0 0 1 46 50.2 L 46 41.8 A 2.5 2.5 0 0 1 48.5 39.3 Z" fill="none" stroke="#6f879c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M 39 30 L 39 59" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 22 L 46 22 L 39 32 Z" fill="#236ead" stroke="#236ead" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 59 10 L 36.3 10" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 30 10 L 39 14.95 L 39 5.05 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

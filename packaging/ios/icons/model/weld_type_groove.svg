@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_type_groove</title>
+<path d="M 24 47 A 8 6 0 0 0 40 47 Z" fill="#236ead"/>
+<path d="M 4 23 L 60 23 L 60 47 L 4 47 Z" fill="#b8c3cf"/>
+<path d="M 16 23 Q 32 9 48 23 L 34.5 47 L 29.5 47 Z" fill="#328bd3"/>
+</svg>

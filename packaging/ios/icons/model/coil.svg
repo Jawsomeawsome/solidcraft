@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>coil</title>
+<path d="M 12 14 A 20 6 0 0 0 32 20 A 20 6 0 0 0 52 14" fill="none" stroke="#b9ddf8" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 12 26 A 20 6 0 0 0 32 32 A 20 6 0 0 0 52 26" fill="none" stroke="#b9ddf8" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 12 38 A 20 6 0 0 0 32 44 A 20 6 0 0 0 52 38" fill="none" stroke="#b9ddf8" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 12 50 A 20 6 0 0 0 32 56 A 20 6 0 0 0 52 50" fill="none" stroke="#b9ddf8" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 12 14 L 52 26" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 12 26 L 52 38" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 12 38 L 52 50" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 52 14 A 20 6 0 0 0 32 8 A 20 6 0 0 0 12 14" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

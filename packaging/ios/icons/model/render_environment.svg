@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_environment</title>
+<path d="M 32 44 L 58 44 A 26 26 0 0 0 32 18 A 26 26 0 0 0 6 44 Z" fill="#b9ddf8"/>
+<path d="M 6 44 A 26 9 0 1 0 58 44 A 26 9 0 1 0 6 44 Z" fill="#b8c3cf"/>
+<path d="M 58 44 A 26 26 0 0 0 32 18 A 26 26 0 0 0 6 44" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="32" cy="39" r="7" fill="#8e9faf"/>
+<circle cx="48.01" cy="23.51" r="6.9" fill="#ffffff"/>
+<circle cx="48.01" cy="23.51" r="5.5" fill="#236ead"/>
+</svg>

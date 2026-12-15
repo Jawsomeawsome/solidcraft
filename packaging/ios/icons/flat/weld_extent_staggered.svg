@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_extent_staggered</title>
+<path d="M 5 32 L 59 32" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 9 14 L 14 14 A 4 4 0 0 1 18 18 L 18 20 A 4 4 0 0 1 14 24 L 9 24 A 4 4 0 0 1 5 20 L 5 18 A 4 4 0 0 1 9 14 Z" fill="currentColor"/>
+<path d="M 23 40 L 28 40 A 4 4 0 0 1 32 44 L 32 46 A 4 4 0 0 1 28 50 L 23 50 A 4 4 0 0 1 19 46 L 19 44 A 4 4 0 0 1 23 40 Z" fill="currentColor"/>
+<path d="M 36 14 L 41 14 A 4 4 0 0 1 45 18 L 45 20 A 4 4 0 0 1 41 24 L 36 24 A 4 4 0 0 1 32 20 L 32 18 A 4 4 0 0 1 36 14 Z" fill="currentColor"/>
+<path d="M 50 40 L 55 40 A 4 4 0 0 1 59 44 L 59 46 A 4 4 0 0 1 55 50 L 50 50 A 4 4 0 0 1 46 46 L 46 44 A 4 4 0 0 1 50 40 Z" fill="currentColor"/>
+</svg>

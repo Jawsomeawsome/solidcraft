@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>fit_section</title>
+<path d="M 7 50 C 9.17 47.33 15.17 38.67 20 34 C 24.83 29.33 29.83 24.67 36 22 C 42.17 19.33 53.5 18.67 57 18" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="9" cy="38" r="4.8" fill="#ffffff"/>
+<circle cx="9" cy="38" r="3.6" fill="currentColor"/>
+<circle cx="17" cy="47" r="4.8" fill="#ffffff"/>
+<circle cx="17" cy="47" r="3.6" fill="currentColor"/>
+<circle cx="24" cy="23" r="4.8" fill="#ffffff"/>
+<circle cx="24" cy="23" r="3.6" fill="currentColor"/>
+<circle cx="33" cy="33" r="4.8" fill="#ffffff"/>
+<circle cx="33" cy="33" r="3.6" fill="currentColor"/>
+<circle cx="41" cy="13" r="4.8" fill="#ffffff"/>
+<circle cx="41" cy="13" r="3.6" fill="currentColor"/>
+<circle cx="50" cy="27" r="4.8" fill="#ffffff"/>
+<circle cx="50" cy="27" r="3.6" fill="currentColor"/>
+</svg>

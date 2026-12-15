@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>edge_continuity</title>
+<path d="M 7 52 C 13 36 22 27 32 27" fill="none" stroke="#b8c3cf" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 27 C 42 27 51 36 57 52" fill="none" stroke="#8e9faf" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 14 L 32 40" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 14 L 32 40" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

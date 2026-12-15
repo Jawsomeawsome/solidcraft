@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>construction_line_angle</title>
+<path d="M 10 52 L 34 52 A 24 24 0 0 0 32.55 43.79 A 24 24 0 0 0 28.39 36.57 Z" fill="#b9ddf8"/>
+<path d="M 10 52 L 58 52" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 10 52 L 56 13.4" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6.5"/>
+<circle cx="10" cy="52" r="5.9" fill="#ffffff"/>
+<circle cx="10" cy="52" r="4.4" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>reverse_normal</title>
+<path d="M 32 22 L 32 5" fill="none" stroke="#6f879c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4.5"/>
+<path d="M 14 20 L 60 20 L 50 42 L 4 42 Z" fill="#b8c3cf"/>
+<path d="M 32 31 L 32 60" fill="none" stroke="#ffffff" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 31 L 32 53.7" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 60 L 36.95 51 L 27.05 51 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="32" cy="31" r="4.4" fill="#ffffff"/>
+<circle cx="32" cy="31" r="3.2" fill="#236ead"/>
+</svg>

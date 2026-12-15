@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>edit</title>
+<path d="M 17.8 37.8 L 26.2 46.2 L 54.2 18.2 L 45.8 9.8 Z" fill="#328bd3"/>
+<path d="M 41.8 13.8 L 50.2 22.2 L 54.2 18.2 L 45.8 9.8 Z" fill="#236ead"/>
+<path d="M 17.8 37.8 L 26.2 46.2 L 11 53 Z" fill="#8e9faf"/>
+<path d="M 28 57 L 55 57" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

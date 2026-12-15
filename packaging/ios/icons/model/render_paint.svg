@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_paint</title>
+<path d="M 7 50 C 8.83 51.17 14.17 56.83 18 57 C 21.83 57.17 26 51.17 30 51 C 34 50.83 40 55.17 42 56" fill="none" stroke="#b9ddf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54 9 L 36 27" fill="none" stroke="#8e9faf" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 33 30 L 30 33" fill="none" stroke="#b8c3cf" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31 28 L 37 34 Q 32 48 17 48 Q 24 40 31 28 Z" fill="#328bd3" stroke="#328bd3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

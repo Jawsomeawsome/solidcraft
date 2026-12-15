@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>decal</title>
+<path d="M 6 22 L 17 11 L 57 11 L 46 22 Z" fill="#e2e8ef"/>
+<path d="M 46 22 L 57 11 L 57 45 L 46 56 Z" fill="#8e9faf"/>
+<path d="M 6 22 L 46 22 L 46 56 L 6 56 Z" fill="#b8c3cf"/>
+<path d="M 16 29 L 36 29 A 3 3 0 0 1 39 32 L 39 46 A 3 3 0 0 1 36 49 L 16 49 A 3 3 0 0 1 13 46 L 13 32 A 3 3 0 0 1 16 29 Z" fill="#328bd3"/>
+<circle cx="26" cy="39" r="6" fill="#b9ddf8"/>
+</svg>

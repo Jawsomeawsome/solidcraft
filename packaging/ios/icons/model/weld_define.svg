@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_define</title>
+<path d="M 6 4 L 19 4 L 19 38 L 6 38 Z" fill="#8e9faf"/>
+<path d="M 6 38 L 58 38 L 58 48 L 6 48 Z" fill="#b8c3cf"/>
+<path d="M 19 14 L 19 38 L 43 38 Z" fill="#328bd3"/>
+<path d="M 19 52 L 19 60" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 43 52 L 43 60" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 23.9 56 L 38.1 56" fill="none" stroke="#236ead" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 43 56 L 36 52.15 L 36 59.85 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 19 56 L 26 59.85 L 26 52.15 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

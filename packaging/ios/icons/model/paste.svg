@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>paste</title>
+<path d="M 11 10 L 41 10 A 5 5 0 0 1 46 15 L 46 53 A 5 5 0 0 1 41 58 L 11 58 A 5 5 0 0 1 6 53 L 6 15 A 5 5 0 0 1 11 10 Z" fill="#b8c3cf"/>
+<path d="M 19 4 L 33 4 A 3 3 0 0 1 36 7 L 36 14 A 3 3 0 0 1 33 17 L 19 17 A 3 3 0 0 1 16 14 L 16 7 A 3 3 0 0 1 19 4 Z" fill="#8e9faf"/>
+<path d="M 28 26 L 54 26 A 4 4 0 0 1 58 30 L 58 56 A 4 4 0 0 1 54 60 L 28 60 A 4 4 0 0 1 24 56 L 24 30 A 4 4 0 0 1 28 26 Z" fill="#ffffff" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 28 26 L 54 26 A 4 4 0 0 1 58 30 L 58 56 A 4 4 0 0 1 54 60 L 28 60 A 4 4 0 0 1 24 56 L 24 30 A 4 4 0 0 1 28 26 Z" fill="#328bd3"/>
+</svg>

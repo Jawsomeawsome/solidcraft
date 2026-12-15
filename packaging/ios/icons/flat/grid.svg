@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>grid</title>
+<path d="M 10 7 L 54 7 A 3 3 0 0 1 57 10 L 57 54 A 3 3 0 0 1 54 57 L 10 57 A 3 3 0 0 1 7 54 L 7 10 A 3 3 0 0 1 10 7 Z" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 23.7 7 L 23.7 57" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 7 23.7 L 57 23.7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 40.3 7 L 40.3 57" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 7 40.3 L 57 40.3" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
