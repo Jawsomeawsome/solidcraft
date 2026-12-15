@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>auto_constrain</title>
+<path d="M 10 10 L 10 54 L 54 54" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 10 41 L 23 41 L 23 54" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 41 7 L 37.46 19.46 L 25 23 L 37.46 26.54 L 41 39 L 44.54 26.54 L 57 23 L 44.54 19.46 Z" fill="#236ead"/>
+</svg>

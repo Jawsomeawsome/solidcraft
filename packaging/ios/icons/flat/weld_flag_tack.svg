@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_flag_tack</title>
+<path d="M 5 32 L 59 32" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="18" cy="32" r="10.5" fill="#ffffff"/>
+<circle cx="18" cy="32" r="8.5" fill="currentColor"/>
+<circle cx="46" cy="32" r="10.5" fill="#ffffff"/>
+<circle cx="46" cy="32" r="8.5" fill="currentColor"/>
+</svg>

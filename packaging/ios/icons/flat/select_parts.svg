@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>select_parts</title>
+<path d="M 36.17 25.94 L 41.85 25.38 L 41.85 20.62 L 36.17 20.06 L 34.4 15.77 L 38.01 11.35 L 34.65 7.99 L 30.23 11.6 L 25.94 9.83 L 25.38 4.15 L 20.62 4.15 L 20.06 9.83 L 15.77 11.6 L 11.35 7.99 L 7.99 11.35 L 11.6 15.77 L 9.83 20.06 L 4.15 20.62 L 4.15 25.38 L 9.83 25.94 L 11.6 30.23 L 7.99 34.65 L 11.35 38.01 L 15.77 34.4 L 20.06 36.17 L 20.62 41.85 L 25.38 41.85 L 25.94 36.17 L 30.23 34.4 L 34.65 38.01 L 38.01 34.65 L 34.4 30.23 Z M 17 23 A 6 6 0 1 0 29 23 A 6 6 0 1 0 17 23 Z" fill="currentColor" fill-rule="evenodd"/>
+<path d="M 35 32 L 35 57 L 41.5 50.5 L 46.5 60 L 51.5 57.5 L 46.5 48.5 L 55 48 Z" fill="#ffffff" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 35 32 L 35 57 L 41.5 50.5 L 46.5 60 L 51.5 57.5 L 46.5 48.5 L 55 48 Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

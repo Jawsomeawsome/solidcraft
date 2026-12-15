@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>explode</title>
+<path d="M 11 6 L 47 6 L 39 16 L 3 16 Z" fill="#328bd3"/>
+<path d="M 11 27 L 47 27 L 39 37 L 3 37 Z" fill="#b8c3cf"/>
+<path d="M 11 48 L 47 48 L 39 58 L 3 58 Z" fill="#328bd3"/>
+<path d="M 55 28 L 55 10.6" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 55 5 L 50.6 13 L 59.4 13 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 55 36 L 55 53.4" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 55 59 L 59.4 51 L 50.6 51 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

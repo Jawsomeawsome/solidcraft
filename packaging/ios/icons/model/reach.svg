@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>reach</title>
+<path d="M 7 50 L 27 50 A 2 2 0 0 1 29 52 L 29 56 A 2 2 0 0 1 27 58 L 7 58 A 2 2 0 0 1 5 56 L 5 52 A 2 2 0 0 1 7 50 Z" fill="#8e9faf"/>
+<path d="M 17 50 L 24 24" fill="none" stroke="#b8c3cf" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 24 24 L 44 19" fill="none" stroke="#b8c3cf" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="24" cy="24" r="2.6" fill="#34465b"/>
+<circle cx="51" cy="14" r="9.4" fill="#ffffff"/>
+<circle cx="51" cy="14" r="6.5" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="51" cy="14" r="2.6" fill="#236ead"/>
+</svg>

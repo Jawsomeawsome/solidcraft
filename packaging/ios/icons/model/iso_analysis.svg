@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>iso_analysis</title>
+<defs><clipPath id="c0"><path d="M 5 44 C 16 24 30 16 46 8 C 54 22 58 34 59 48 C 42 46 26 50 14 58 Z"/></clipPath></defs>
+<path d="M 5 44 C 16 24 30 16 46 8 C 54 22 58 34 59 48 C 42 46 26 50 14 58 Z" fill="#b8c3cf"/>
+<g clip-path="url(#c0)">
+<path d="M 16 28 C 30 36 34 46 30 58" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 30 16 C 44 26 48 38 46 52" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 6 50 C 24 36 40 30 60 30" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

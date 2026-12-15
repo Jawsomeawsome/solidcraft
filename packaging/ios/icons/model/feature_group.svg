@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>feature_group</title>
+<path d="M 10 9 L 26 9 A 3 3 0 0 1 29 12 L 29 18 A 3 3 0 0 1 26 21 L 10 21 A 3 3 0 0 1 7 18 L 7 12 A 3 3 0 0 1 10 9 Z" fill="#236ead"/>
+<path d="M 11 18 L 53 18 A 7 7 0 0 1 60 25 L 60 45 A 7 7 0 0 1 53 52 L 11 52 A 7 7 0 0 1 4 45 L 4 25 A 7 7 0 0 1 11 18 Z" fill="#ffffff"/>
+<path d="M 11.5 18.5 L 52.5 18.5 A 7 7 0 0 1 59.5 25.5 L 59.5 44.5 A 7 7 0 0 1 52.5 51.5 L 11.5 51.5 A 7 7 0 0 1 4.5 44.5 L 4.5 25.5 A 7 7 0 0 1 11.5 18.5 Z" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 12 28 L 21 28 A 2 2 0 0 1 23 30 L 23 40 A 2 2 0 0 1 21 42 L 12 42 A 2 2 0 0 1 10 40 L 10 30 A 2 2 0 0 1 12 28 Z" fill="#b8c3cf"/>
+<path d="M 27.5 28 L 36.5 28 A 2 2 0 0 1 38.5 30 L 38.5 40 A 2 2 0 0 1 36.5 42 L 27.5 42 A 2 2 0 0 1 25.5 40 L 25.5 30 A 2 2 0 0 1 27.5 28 Z" fill="#b8c3cf"/>
+<path d="M 43 28 L 52 28 A 2 2 0 0 1 54 30 L 54 40 A 2 2 0 0 1 52 42 L 43 42 A 2 2 0 0 1 41 40 L 41 30 A 2 2 0 0 1 43 28 Z" fill="#b8c3cf"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>plane_two_edges</title>
+<path d="M 20 18 L 56 18 L 44 46 L 8 46 Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 4.6 54 L 23.4 10" fill="none" stroke="#6f879c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 40.6 54 L 59.4 10" fill="none" stroke="#6f879c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

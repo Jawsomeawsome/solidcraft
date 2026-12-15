@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_both_sides</title>
+<path d="M 6 52 L 58 52" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 8 L 32 52" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 27.5 47.5 L 27.5 27 L 8 47.5 Z" fill="currentColor"/>
+<path d="M 36.5 47.5 L 36.5 27 L 56 47.5 Z" fill="currentColor"/>
+</svg>

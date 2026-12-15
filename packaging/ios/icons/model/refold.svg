@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>refold</title>
+<path d="M 4 42 L 32 42 L 32 53 L 4 53 Z" fill="#b8c3cf"/>
+<path d="M 21 8 L 32 8 L 32 42 L 21 42 Z" fill="#328bd3"/>
+<path d="M 38 48 L 60 48" fill="none" stroke="#6f879c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4.5"/>
+<path d="M 56.26 35.95 A 25 25 0 0 0 53.02 28.46 A 25 25 0 0 0 47.54 22.42" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 42.17 19.16 L 47.3 28.06 L 52.43 19.59 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

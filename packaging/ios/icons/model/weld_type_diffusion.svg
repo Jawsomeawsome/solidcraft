@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_type_diffusion</title>
+<path d="M 5 14 L 59 14 L 59 32 L 5 32 Z" fill="#b8c3cf"/>
+<path d="M 5 32 L 59 32 L 59 50 L 5 50 Z" fill="#8e9faf"/>
+<path d="M 5 25 L 59 25 L 59 39 L 5 39 Z" fill="#b9ddf8"/>
+<circle cx="13" cy="29" r="3.2" fill="#236ead"/>
+<circle cx="25.7" cy="35" r="3.2" fill="#236ead"/>
+<circle cx="38.3" cy="29" r="3.2" fill="#236ead"/>
+<circle cx="51" cy="35" r="3.2" fill="#236ead"/>
+</svg>

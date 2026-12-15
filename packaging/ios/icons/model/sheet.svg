@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>sheet</title>
+<path d="M 20 40 L 58 40 L 42 57 L 4 57 Z" fill="#b8c3cf"/>
+<path d="M 20 8 L 58 8 L 58 40 L 20 40 Z" fill="#328bd3"/>
+<path d="M 20 40 L 58 40" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

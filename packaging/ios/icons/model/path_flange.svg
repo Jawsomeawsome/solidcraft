@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>path_flange</title>
+<path d="M 16 28 L 58 28 L 48 56 L 6 56 Z" fill="#b8c3cf"/>
+<path d="M 16 8 L 58 8 L 58 28 L 16 28 Z" fill="#328bd3"/>
+<path d="M 16 8 L 16 28 L 6 56 L 6 36 Z" fill="#236ead"/>
+<path d="M 53 28 L 16 28 L 8 51" fill="none" stroke="#b9ddf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4.5"/>
+</svg>

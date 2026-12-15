@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_flip_side</title>
+<path d="M 6 52 L 58 52" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 26 L 32 52" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 27.5 47.5 L 27.5 31 L 11 47.5 Z" fill="currentColor"/>
+<path d="M 38.5 45.8 L 38.5 34 L 50 45.8 Z" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 13.65 20.08 A 19 19 0 0 1 27.73 6.49 A 19 19 0 0 1 46.34 12.54" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 49.62 17.88 L 49.13 7.62 L 40.69 12.79 Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

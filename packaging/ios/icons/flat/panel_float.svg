@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>panel_float</title>
+<path d="M 11 10 L 53 10 A 5 5 0 0 1 58 15 L 58 49 A 5 5 0 0 1 53 54 L 11 54 A 5 5 0 0 1 6 49 L 6 15 A 5 5 0 0 1 11 10 Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 22 21 L 42 21 A 3 3 0 0 1 45 24 L 45 40 A 3 3 0 0 1 42 43 L 22 43 A 3 3 0 0 1 19 40 L 19 24 A 3 3 0 0 1 22 21 Z" fill="currentColor"/>
+</svg>

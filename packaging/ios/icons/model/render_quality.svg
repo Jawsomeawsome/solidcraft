@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_quality</title>
+<path d="M 32 7 L 24 7 L 24 15 L 16 15 L 16 23 L 8 23 L 8 41 L 16 41 L 16 49 L 24 49 L 24 57 L 32 57 Z" fill="#b8c3cf"/>
+<path d="M 32 32 L 32 57 A 25 25 0 0 0 57 32 A 25 25 0 0 0 32 7 Z" fill="#328bd3"/>
+<path d="M 32 4 L 32 60" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

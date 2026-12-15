@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_state_lost_reference</title>
+<path d="M 5 26 L 32 26 L 32 46 L 5 46 Z" fill="#b8c3cf"/>
+<path d="M 34 27.5 L 57.5 27.5 L 57.5 44.5 L 34 44.5 Z" fill="none" stroke="#6f879c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4.5"/>
+<path d="M 18 26 Q 32 15 46 26 L 34.5 46 L 29.5 46 Z" fill="#ffffff"/>
+<path d="M 18 26 Q 32 15 46 26 L 34.5 46 L 29.5 46 Z" fill="#328bd3"/>
+<path d="M 40 6 L 52 18" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 52 6 L 40 18" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

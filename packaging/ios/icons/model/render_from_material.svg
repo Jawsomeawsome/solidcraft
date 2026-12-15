@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_from_material</title>
+<path d="M 4 30 L 10 24 L 26 24 L 20 30 Z" fill="#e2e8ef"/>
+<path d="M 20 30 L 26 24 L 26 42 L 20 48 Z" fill="#8e9faf"/>
+<path d="M 4 30 L 20 30 L 20 48 L 4 48 Z" fill="#b8c3cf"/>
+<path d="M 27 36 L 33.4 36" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 39 36 L 31 31.6 L 31 40.4 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="50" cy="36" r="10.5" fill="#328bd3"/>
+<circle cx="46.22" cy="32.22" r="2.52" fill="#b9ddf8"/>
+</svg>

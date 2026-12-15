@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>shield</title>
+<path d="M 32 5 L 54 13 L 54 30 C 54 44 44 54 32 59 C 20 54 10 44 10 30 L 10 13 Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 22 31 L 29 38 L 42 24" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

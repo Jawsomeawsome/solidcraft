@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>constrain</title>
+<path d="M 6 10 L 15 10 A 2 2 0 0 1 17 12 L 17 52 A 2 2 0 0 1 15 54 L 6 54 A 2 2 0 0 1 4 52 L 4 12 A 2 2 0 0 1 6 10 Z" fill="#b8c3cf"/>
+<path d="M 49 10 L 58 10 A 2 2 0 0 1 60 12 L 60 52 A 2 2 0 0 1 58 54 L 49 54 A 2 2 0 0 1 47 52 L 47 12 A 2 2 0 0 1 49 10 Z" fill="#b8c3cf"/>
+<path d="M 17 10 L 17 54" fill="none" stroke="#236ead" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 47 10 L 47 54" fill="none" stroke="#236ead" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 21 32 L 25.4 32" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31 32 L 23 27.6 L 23 36.4 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 43 32 L 38.6 32" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 33 32 L 41 36.4 L 41 27.6 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

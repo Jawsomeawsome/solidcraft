@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>construction_line_tangent_at</title>
+<circle cx="24" cy="40" r="16" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 10.6 4 L 60 53.4" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6.5"/>
+<circle cx="35.3" cy="28.7" r="5.9" fill="#ffffff"/>
+<circle cx="35.3" cy="28.7" r="4.4" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

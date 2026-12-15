@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_type_friction</title>
+<path d="M 4 22 L 32 22 L 32 42 L 4 42 Z" fill="#b8c3cf"/>
+<path d="M 32 22 L 60 22 L 60 42 L 32 42 Z" fill="#8e9faf"/>
+<path d="M 26.5 32 A 5.5 15 0 1 0 37.5 32 A 5.5 15 0 1 0 26.5 32 Z" fill="#328bd3"/>
+<path d="M 48.78 12.3 A 7 20 0 0 1 56.3 23.3 A 7 20 0 0 1 54.64 46.96" fill="none" stroke="#ffffff" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48.78 12.3 A 7 20 0 0 1 56.3 23.3 A 7 20 0 0 1 54.64 46.96" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48.78 51.7 L 58.9 49.89 L 52.68 42.19 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

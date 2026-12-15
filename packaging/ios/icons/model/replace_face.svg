@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>replace_face</title>
+<path d="M 44 32 L 54 22 L 54 46 L 44 56 Z" fill="#8e9faf"/>
+<path d="M 8 32 Q 26 14 44 32 L 44 56 L 8 56 Z" fill="#b8c3cf"/>
+<path d="M 8 32 Q 26 14 44 32 L 54 22 Q 36 4 18 22 Z" fill="#328bd3"/>
+<path d="M 8 32 Q 26 14 44 32" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

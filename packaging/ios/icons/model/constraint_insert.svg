@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>constraint_insert</title>
+<path d="M 9 36 L 51 36 A 2 2 0 0 1 53 38 L 53 56 A 2 2 0 0 1 51 58 L 9 58 A 2 2 0 0 1 7 56 L 7 38 A 2 2 0 0 1 9 36 Z M 21 34 L 39 34 L 39 49 L 21 49 Z" fill="#b8c3cf" fill-rule="evenodd"/>
+<path d="M 23.5 12 L 36.5 12 L 36.5 43 L 23.5 43 Z" fill="#328bd3"/>
+<path d="M 16 5 L 44 5 A 2 2 0 0 1 46 7 L 46 12 A 2 2 0 0 1 44 14 L 16 14 A 2 2 0 0 1 14 12 L 14 7 A 2 2 0 0 1 16 5 Z" fill="#236ead"/>
+<path d="M 54 7 L 54 23.4" fill="none" stroke="#236ead" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54 29 L 58.4 21 L 49.6 21 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

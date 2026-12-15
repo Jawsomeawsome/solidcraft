@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>reorder</title>
+<path d="M 8 7 L 38 7 A 3 3 0 0 1 41 10 L 41 17 A 3 3 0 0 1 38 20 L 8 20 A 3 3 0 0 1 5 17 L 5 10 A 3 3 0 0 1 8 7 Z" fill="#b8c3cf"/>
+<path d="M 8 25.5 L 38 25.5 A 3 3 0 0 1 41 28.5 L 41 35.5 A 3 3 0 0 1 38 38.5 L 8 38.5 A 3 3 0 0 1 5 35.5 L 5 28.5 A 3 3 0 0 1 8 25.5 Z" fill="#328bd3"/>
+<path d="M 8 44 L 38 44 A 3 3 0 0 1 41 47 L 41 54 A 3 3 0 0 1 38 57 L 8 57 A 3 3 0 0 1 5 54 L 5 47 A 3 3 0 0 1 8 44 Z" fill="#b8c3cf"/>
+<path d="M 51 12.3 L 51 51.7" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 51 58 L 55.95 49 L 46.05 49 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 51 6 L 46.05 15 L 55.95 15 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>offset_face</title>
+<path d="M 4 28 L 12 20 L 38 20 L 30 28 Z" fill="#e2e8ef"/>
+<path d="M 30 28 L 38 20 L 38 46 L 30 54 Z" fill="#8e9faf"/>
+<path d="M 4 28 L 30 28 L 30 54 L 4 54 Z" fill="#b8c3cf"/>
+<path d="M 30 28 L 38 20 L 47 20 L 39 28 Z" fill="#b9ddf8"/>
+<path d="M 39 28 L 47 20 L 47 46 L 39 54 Z" fill="#236ead"/>
+<path d="M 30 28 L 39 28 L 39 54 L 30 54 Z" fill="#328bd3"/>
+<path d="M 45 38 L 55.4 38" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 61 38 L 53 33.6 L 53 42.4 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

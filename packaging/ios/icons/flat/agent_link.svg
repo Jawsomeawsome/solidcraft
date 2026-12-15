@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>agent_link</title>
+<path d="M 30 30 L 50 50" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 23 4 Q 25.66 20.34 42 23 Q 25.66 25.66 23 42 Q 20.34 25.66 4 23 Q 20.34 20.34 23 4 Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="50" cy="50" r="8" fill="currentColor"/>
+</svg>

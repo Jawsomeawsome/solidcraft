@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>extend_law</title>
+<path d="M 5 10 L 28 10 L 28 54 L 5 54 Z" fill="#b8c3cf"/>
+<path d="M 28 10 L 40 10 C 60 20 36 40 56 54 L 28 54 Z" fill="#b9ddf8"/>
+<path d="M 40 10 C 60 20 36 40 56 54" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 29 32 L 38.1 32" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 43 32 L 36 28.15 L 36 35.85 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

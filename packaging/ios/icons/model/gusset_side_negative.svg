@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>gusset_side_negative</title>
+<path d="M 7 46 L 57 46 A 2 2 0 0 1 59 48 L 59 56 A 2 2 0 0 1 57 58 L 7 58 A 2 2 0 0 1 5 56 L 5 48 A 2 2 0 0 1 7 46 Z" fill="#b8c3cf"/>
+<path d="M 16.5 10 L 30.5 10 L 30.5 46 L 16.5 46 Z" fill="#328bd3"/>
+<path d="M 32 3 L 32 46" fill="none" stroke="#6f879c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 4.5 1 4.5"/>
+</svg>

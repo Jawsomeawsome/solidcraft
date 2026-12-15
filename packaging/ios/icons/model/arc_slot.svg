@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>arc_slot</title>
+<path d="M 58.05 31.15 A 34 34 0 0 0 32 19 A 34 34 0 0 0 5.95 31.15 A 8 8 0 0 0 6.94 42.42 A 8 8 0 0 0 18.21 41.43 A 18 18 0 0 1 32 35 A 18 18 0 0 1 45.79 41.43 A 8 8 0 0 0 57.06 42.42 A 8 8 0 0 0 58.05 31.15 Z" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="51.92" cy="36.29" r="3.4" fill="#236ead"/>
+<circle cx="32" cy="27" r="3.4" fill="#236ead"/>
+<circle cx="12.08" cy="36.29" r="3.4" fill="#236ead"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>activate</title>
+<path d="M 9 22 L 20 11 L 52 11 L 41 22 Z" fill="#b9ddf8"/>
+<path d="M 41 22 L 52 11 L 52 41 L 41 52 Z" fill="#236ead"/>
+<path d="M 9 22 L 41 22 L 41 52 L 9 52 Z" fill="#328bd3"/>
+<circle cx="48" cy="48" r="12.2" fill="#ffffff"/>
+<circle cx="48" cy="48" r="10" fill="#236ead"/>
+<circle cx="48" cy="48" r="3" fill="#ffffff"/>
+</svg>

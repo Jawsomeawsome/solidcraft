@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>infinite</title>
+<path d="M 10.81 49.93 L 53.19 14.07" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 58 10 L 47.93 12.03 L 54.33 19.59 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 6 54 L 16.07 51.97 L 9.67 44.41 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="32" cy="32" r="7.1" fill="#ffffff"/>
+<circle cx="32" cy="32" r="4.4" fill="none" stroke="#236ead" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

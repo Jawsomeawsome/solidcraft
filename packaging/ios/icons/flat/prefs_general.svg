@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>prefs_general</title>
+<path d="M 7 13 L 57 13" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="22" cy="13" r="9.4" fill="#ffffff"/>
+<circle cx="22" cy="13" r="7" fill="currentColor"/>
+<path d="M 7 32 L 57 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="43" cy="32" r="9.4" fill="#ffffff"/>
+<circle cx="43" cy="32" r="7" fill="currentColor"/>
+<path d="M 7 51 L 57 51" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="27" cy="51" r="9.4" fill="#ffffff"/>
+<circle cx="27" cy="51" r="7" fill="currentColor"/>
+</svg>

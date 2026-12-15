@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>intersect</title>
+<path d="M 19 12 L 27 4 L 49 4 L 41 12 Z" fill="#e2e8ef"/>
+<path d="M 41 12 L 49 4 L 49 50 L 41 58 Z" fill="#8e9faf"/>
+<path d="M 19 12 L 41 12 L 41 58 L 19 58 Z" fill="#b8c3cf"/>
+<path d="M 3 41 L 43 41 L 61 23 L 21 23 Z" fill="#b9ddf8"/>
+<path d="M 19 12 L 27 4 L 49 4 L 41 12 Z" fill="#e2e8ef"/>
+<path d="M 41 12 L 49 4 L 49 28 L 41 36 Z" fill="#8e9faf"/>
+<path d="M 19 12 L 41 12 L 41 36 L 19 36 Z" fill="#b8c3cf"/>
+<path d="M 19 36 L 41 36 L 49 28" fill="none" stroke="#236ead" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

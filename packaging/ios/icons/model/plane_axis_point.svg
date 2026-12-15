@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>plane_axis_point</title>
+<path d="M 18 18 L 58 18 L 46 48 L 6 48 Z" fill="#b9ddf8" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 12.5 58 L 32.5 6" fill="none" stroke="#6f879c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 4.5 1 4.5"/>
+<circle cx="44" cy="33" r="6" fill="#ffffff"/>
+<circle cx="44" cy="33" r="4.6" fill="#6f879c"/>
+</svg>

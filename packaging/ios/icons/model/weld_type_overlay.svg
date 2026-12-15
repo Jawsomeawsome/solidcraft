@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_type_overlay</title>
+<path d="M 4 28 A 8 9 0 1 0 20 28 A 8 9 0 1 0 4 28 Z" fill="#328bd3"/>
+<path d="M 17.3 28 A 8 9 0 1 0 33.3 28 A 8 9 0 1 0 17.3 28 Z" fill="#328bd3"/>
+<path d="M 30.7 28 A 8 9 0 1 0 46.7 28 A 8 9 0 1 0 30.7 28 Z" fill="#328bd3"/>
+<path d="M 44 28 A 8 9 0 1 0 60 28 A 8 9 0 1 0 44 28 Z" fill="#328bd3"/>
+<path d="M 5 26 L 59 26 L 59 32 L 5 32 Z" fill="#328bd3"/>
+<path d="M 5 32 L 59 32 L 59 48 L 5 48 Z" fill="#b8c3cf"/>
+</svg>

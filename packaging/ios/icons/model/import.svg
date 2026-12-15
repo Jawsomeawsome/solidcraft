@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>import</title>
+<path d="M 23 6 L 46 6 L 56 16 L 56 53 A 3 3 0 0 1 53 56 L 23 56 A 3 3 0 0 1 20 53 L 20 9 A 3 3 0 0 1 23 6 Z" fill="#b8c3cf"/>
+<path d="M 46 6 L 56 16 L 46 16 Z" fill="#8e9faf"/>
+<path d="M 8 34 L 40 34" fill="none" stroke="#ffffff" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 8 34 L 32.3 34" fill="none" stroke="#236ead" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 40 34 L 29 27.95 L 29 40.05 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

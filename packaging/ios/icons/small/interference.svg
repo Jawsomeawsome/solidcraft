@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>interference</title>
+<path d="M 7 4 L 37 4 A 3 3 0 0 1 40 7 L 40 37 A 3 3 0 0 1 37 40 L 7 40 A 3 3 0 0 1 4 37 L 4 7 A 3 3 0 0 1 7 4 Z" fill="#b8c3cf"/>
+<path d="M 27 24 L 57 24 A 3 3 0 0 1 60 27 L 60 57 A 3 3 0 0 1 57 60 L 27 60 A 3 3 0 0 1 24 57 L 24 27 A 3 3 0 0 1 27 24 Z" fill="#8e9faf"/>
+<path d="M 24 24 L 40 24 L 40 40 L 24 40 Z" fill="#236ead"/>
+</svg>

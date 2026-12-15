@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>shell</title>
+<path d="M 12 14 L 52 14 A 4 4 0 0 1 56 18 L 56 52 A 4 4 0 0 1 52 56 L 12 56 A 4 4 0 0 1 8 52 L 8 18 A 4 4 0 0 1 12 14 Z M 17 6 L 47 6 L 47 47 L 17 47 Z" fill="#b8c3cf" fill-rule="evenodd"/>
+<path d="M 17 15 L 17 47 L 47 47 L 47 15" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

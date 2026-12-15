@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>boss</title>
+<path d="M 14 40 L 60 40 L 50 58 L 4 58 Z" fill="#b8c3cf"/>
+<path d="M 19 14 L 19 46 A 13 4.68 0 0 0 45 46 L 45 14 Z" fill="#328bd3"/>
+<path d="M 19 14 A 13 4.68 0 1 0 45 14 A 13 4.68 0 1 0 19 14 Z" fill="#b9ddf8"/>
+<path d="M 26 14 A 6 2.4 0 1 0 38 14 A 6 2.4 0 1 0 26 14 Z" fill="#236ead"/>
+</svg>

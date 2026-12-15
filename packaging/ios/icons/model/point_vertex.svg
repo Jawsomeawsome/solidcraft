@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>point_vertex</title>
+<path d="M 6 28 L 17 17 L 53 17 L 42 28 Z" fill="#e2e8ef"/>
+<path d="M 42 28 L 53 17 L 53 45 L 42 56 Z" fill="#8e9faf"/>
+<path d="M 6 28 L 42 28 L 42 56 L 6 56 Z" fill="#b8c3cf"/>
+<circle cx="42" cy="28" r="8.6" fill="#ffffff"/>
+<circle cx="42" cy="28" r="7" fill="#236ead"/>
+</svg>

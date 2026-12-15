@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>flat</title>
+<path d="M 21 5 L 43 5 L 43 59 L 21 59 Z" fill="#328bd3"/>
+<path d="M 5 21 L 59 21 L 59 43 L 5 43 Z" fill="#328bd3"/>
+<path d="M 21 21 L 43 21 L 43 43 L 21 43 Z" fill="#b8c3cf"/>
+<path d="M 21 21 L 43 21 L 43 43 L 21 43 Z" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

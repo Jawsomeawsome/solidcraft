@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>sketch3d</title>
+<path d="M 4 58 L 38 58 L 58 38 L 24 38 Z" fill="#b8c3cf"/>
+<path d="M 13 52 L 35 52 L 47 40 L 47 9" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="13" cy="52" r="6" fill="#ffffff"/>
+<circle cx="13" cy="52" r="4.6" fill="#236ead"/>
+<circle cx="35" cy="52" r="6" fill="#ffffff"/>
+<circle cx="35" cy="52" r="4.6" fill="#236ead"/>
+<circle cx="47" cy="40" r="6" fill="#ffffff"/>
+<circle cx="47" cy="40" r="4.6" fill="#236ead"/>
+<circle cx="47" cy="9" r="6" fill="#ffffff"/>
+<circle cx="47" cy="9" r="4.6" fill="#236ead"/>
+</svg>

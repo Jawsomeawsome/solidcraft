@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>blend_surface</title>
+<path d="M 3 34 L 13 16 L 24 16 L 14 34 Z" fill="#b8c3cf"/>
+<path d="M 40 56 L 50 38 L 61 38 L 51 56 Z" fill="#b8c3cf"/>
+<path d="M 14 34 C 28 34 26 56 40 56 L 50 38 C 36 38 38 16 24 16 Z" fill="#328bd3"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>drive</title>
+<path d="M 22 44 L 51 15" fill="none" stroke="#8e9faf" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 43.75 54.14 A 24 24 0 0 0 42.25 31.11 A 24 24 0 0 0 22.02 20" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 43.75 54.14 A 24 24 0 0 0 42.25 31.11 A 24 24 0 0 0 22.02 20" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 15.79 20.82 L 25.36 24.55 L 24.07 14.74 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="22" cy="44" r="13.4" fill="#ffffff"/>
+<circle cx="22" cy="44" r="12" fill="#328bd3"/>
+<path d="M 18.5 38 L 18.5 50 L 28.5 44 Z" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>ruled</title>
+<path d="M 6 17 C 8.67 15.5 16.33 7.67 22 8 C 27.67 8.33 34 18.83 40 19 C 46 19.17 55 10.67 58 9 L 58 53 C 55.33 51.83 47.67 45.5 42 46 C 36.33 46.5 30 55.5 24 56 C 18 56.5 9 50.17 6 49 Z" fill="#b9ddf8"/>
+<path d="M 6 17 L 6 49" fill="none" stroke="#328bd3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 22 8 L 24 56" fill="none" stroke="#328bd3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 40 19 L 42 46" fill="none" stroke="#328bd3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 58 9 L 58 53" fill="none" stroke="#328bd3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 6 17 C 8.67 15.5 16.33 7.67 22 8 C 27.67 8.33 34 18.83 40 19 C 46 19.17 55 10.67 58 9" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 6 49 C 9 50.17 18 56.5 24 56 C 30 55.5 36.33 46.5 42 46 C 47.67 45.5 55.33 51.83 58 53" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

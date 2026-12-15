@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>configuration_table</title>
+<defs><clipPath id="c0"><path d="M 10 8 L 54 8 A 5 5 0 0 1 59 13 L 59 51 A 5 5 0 0 1 54 56 L 10 56 A 5 5 0 0 1 5 51 L 5 13 A 5 5 0 0 1 10 8 Z"/></clipPath></defs>
+<g clip-path="url(#c0)">
+<path d="M 5 8 L 59 8 L 59 56 L 5 56 Z" fill="#b8c3cf"/>
+<path d="M 5 8 L 59 8 L 59 20 L 5 20 Z" fill="#8e9faf"/>
+<path d="M 5 32 L 59 32 L 59 44 L 5 44 Z" fill="#328bd3"/>
+<path d="M 5 20 L 59 20" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 5 32 L 59 32" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 5 44 L 59 44" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 24 8 L 24 56" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

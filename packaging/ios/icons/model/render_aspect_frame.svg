@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_aspect_frame</title>
+<path d="M 8 14 L 56 14 A 4 4 0 0 1 60 18 L 60 46 A 4 4 0 0 1 56 50 L 8 50 A 4 4 0 0 1 4 46 L 4 18 A 4 4 0 0 1 8 14 Z" fill="#b8c3cf"/>
+<path d="M 17 7 L 47 7 A 2 2 0 0 1 49 9 L 49 55 A 2 2 0 0 1 47 57 L 17 57 A 2 2 0 0 1 15 55 L 15 9 A 2 2 0 0 1 17 7 Z" fill="#ffffff"/>
+<path d="M 18.5 8.5 L 45.5 8.5 A 2 2 0 0 1 47.5 10.5 L 47.5 53.5 A 2 2 0 0 1 45.5 55.5 L 18.5 55.5 A 2 2 0 0 1 16.5 53.5 L 16.5 10.5 A 2 2 0 0 1 18.5 8.5 Z" fill="#b9ddf8" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

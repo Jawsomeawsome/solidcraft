@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>fastener</title>
+<defs><clipPath id="c0"><path d="M 25 19 L 39 19 L 39 54 L 35 60 L 29 60 L 25 54 Z"/></clipPath></defs>
+<path d="M 14 10 L 18 5 L 46 5 L 50 10 L 50 19 L 14 19 Z" fill="#8e9faf"/>
+<g clip-path="url(#c0)">
+<path d="M 22 19 L 42 19 L 42 60 L 22 60 Z" fill="#328bd3"/>
+<path d="M 23 31 L 41 26" fill="none" stroke="#b9ddf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 23 40 L 41 35" fill="none" stroke="#b9ddf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 23 49 L 41 44" fill="none" stroke="#b9ddf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 23 58 L 41 53" fill="none" stroke="#b9ddf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

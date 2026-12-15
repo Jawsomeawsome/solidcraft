@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>pattern_path</title>
+<path d="M 9 50 C 11.5 46.67 18.5 32.33 24 30 C 29.5 27.67 36.83 38.67 42 36 C 47.17 33.33 52.83 17.67 55 14" fill="none" stroke="#6f879c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<circle cx="9" cy="50" r="7" fill="#b8c3cf"/>
+<circle cx="24" cy="30" r="7" fill="#328bd3"/>
+<circle cx="42" cy="36" r="7" fill="#328bd3"/>
+<circle cx="55" cy="14" r="7" fill="#328bd3"/>
+</svg>

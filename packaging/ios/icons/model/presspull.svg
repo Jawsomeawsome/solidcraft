@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>presspull</title>
+<path d="M 7 34 L 17 24 L 57 24 L 47 34 Z" fill="#e2e8ef"/>
+<path d="M 47 34 L 57 24 L 57 46 L 47 56 Z" fill="#8e9faf"/>
+<path d="M 7 34 L 47 34 L 47 56 L 7 56 Z" fill="#b8c3cf"/>
+<path d="M 7 34 L 17 24 L 57 24 L 47 34 Z" fill="#328bd3"/>
+<path d="M 32 4 L 32 46" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 10.3 L 32 39.7" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 46 L 36.95 37 L 27.05 37 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 4 L 27.05 13 L 36.95 13 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

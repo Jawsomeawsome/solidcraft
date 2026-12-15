@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>offset</title>
+<path d="M 56 8 A 48 48 0 0 0 22.06 22.06 A 48 48 0 0 0 8 56" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 32 A 24 24 0 0 0 39.03 39.03 A 24 24 0 0 0 32 56" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 24.89 24.89 L 32.24 32.24" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 36.2 36.2 L 33.66 27.43 L 27.43 33.66 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

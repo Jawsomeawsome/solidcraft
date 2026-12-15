@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>drag_none</title>
+<path d="M 25 16 L 39 16 A 1 1 0 0 1 40 17 L 40 27 A 1 1 0 0 1 39 28 L 25 28 A 1 1 0 0 1 24 27 L 24 17 A 1 1 0 0 1 25 16 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 11 36 L 25 36 A 1 1 0 0 1 26 37 L 26 47 A 1 1 0 0 1 25 48 L 11 48 A 1 1 0 0 1 10 47 L 10 37 A 1 1 0 0 1 11 36 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 39 36 L 53 36 A 1 1 0 0 1 54 37 L 54 47 A 1 1 0 0 1 53 48 L 39 48 A 1 1 0 0 1 38 47 L 38 37 A 1 1 0 0 1 39 36 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 8 58 L 56 6" fill="none" stroke="#ffffff" stroke-width="9.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 8 58 L 56 6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

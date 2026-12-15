@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>thicken</title>
+<path d="M 6 35 C 8.67 33.33 16 25.67 22 25 C 28 24.33 36 32 42 31 C 48 30 55.33 21 58 19 L 58 34 C 55.33 36 48 45 42 46 C 36 47 28 39.33 22 40 C 16 40.67 8.67 48.33 6 50 Z" fill="#b9ddf8"/>
+<path d="M 6 50 C 8.67 48.33 16 40.67 22 40 C 28 39.33 36 47 42 46 C 48 45 55.33 36 58 34" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31 37 L 31 6" fill="none" stroke="#ffffff" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31 37 L 31 12.3" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31 6 L 26.05 15 L 35.95 15 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

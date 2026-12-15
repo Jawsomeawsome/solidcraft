@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_type_cold_pressure</title>
+<path d="M 5 23 L 59 23 L 59 32 L 5 32 Z" fill="#b8c3cf"/>
+<path d="M 5 32 L 59 32 L 59 41 L 5 41 Z" fill="#8e9faf"/>
+<path d="M 22 29 L 42 29 A 3 3 0 0 1 45 32 L 45 32 A 3 3 0 0 1 42 35 L 22 35 A 3 3 0 0 1 19 32 L 19 32 A 3 3 0 0 1 22 29 Z" fill="#328bd3"/>
+<path d="M 32 3 L 32 14" fill="none" stroke="#236ead" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 21 L 37.5 11 L 26.5 11 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 61 L 32 50" fill="none" stroke="#236ead" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 43 L 26.5 53 L 37.5 53 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

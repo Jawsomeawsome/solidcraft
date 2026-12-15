@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>drag_scope_assembly</title>
+<path d="M 19 9 L 24 4 L 44 4 L 39 9 Z" fill="#b9ddf8"/>
+<path d="M 39 9 L 44 4 L 44 19 L 39 24 Z" fill="#236ead"/>
+<path d="M 19 9 L 39 9 L 39 24 L 19 24 Z" fill="#328bd3"/>
+<path d="M 6 29 L 11 24 L 31 24 L 26 29 Z" fill="#b9ddf8"/>
+<path d="M 26 29 L 31 24 L 31 39 L 26 44 Z" fill="#236ead"/>
+<path d="M 6 29 L 26 29 L 26 44 L 6 44 Z" fill="#328bd3"/>
+<path d="M 32 29 L 37 24 L 57 24 L 52 29 Z" fill="#b9ddf8"/>
+<path d="M 52 29 L 57 24 L 57 39 L 52 44 Z" fill="#236ead"/>
+<path d="M 32 29 L 52 29 L 52 44 L 32 44 Z" fill="#328bd3"/>
+<path d="M 13.6 54 L 50.4 54" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 54 L 48 49.6 L 48 58.4 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 8 54 L 16 58.4 L 16 49.6 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

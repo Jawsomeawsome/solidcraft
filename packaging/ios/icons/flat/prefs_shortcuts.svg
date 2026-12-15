@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>prefs_shortcuts</title>
+<path d="M 16 7 L 48 7 A 9 9 0 0 1 57 16 L 57 48 A 9 9 0 0 1 48 57 L 16 57 A 9 9 0 0 1 7 48 L 7 16 A 9 9 0 0 1 16 7 Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 46 L 32 26.8" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 17 L 24.3 31 L 39.7 31 Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

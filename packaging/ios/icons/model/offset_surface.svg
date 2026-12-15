@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>offset_surface</title>
+<path d="M 6 47 Q 32 33 58 47 L 58 58 Q 32 44 6 58 Z" fill="#b8c3cf"/>
+<path d="M 6 16 Q 32 2 58 16 L 58 27 Q 32 13 6 27 Z" fill="#328bd3"/>
+<path d="M 32 40 L 32 28.6" fill="none" stroke="#236ead" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 32 23 L 27.6 31 L 36.4 31 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

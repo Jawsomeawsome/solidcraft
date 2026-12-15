@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>silhouette</title>
+<path d="M 9 25 L 23 11 L 55 11 L 41 25 Z" fill="#e2e8ef"/>
+<path d="M 41 25 L 55 11 L 55 41 L 41 55 Z" fill="#8e9faf"/>
+<path d="M 9 25 L 41 25 L 41 55 L 9 55 Z" fill="#b8c3cf"/>
+<path d="M 9 25 L 23 11 L 55 11 L 55 41 L 41 55 L 9 55 Z" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>pipe</title>
+<path d="M 15 50 L 15 34 Q 15 16 33 16 L 49 16" fill="none" stroke="#328bd3" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 6.5 52 A 8.5 5 0 1 0 23.5 52 A 8.5 5 0 1 0 6.5 52 Z" fill="#b9ddf8"/>
+<path d="M 10.4 52 A 4.6 2.6 0 1 0 19.6 52 A 4.6 2.6 0 1 0 10.4 52 Z" fill="#236ead"/>
+</svg>

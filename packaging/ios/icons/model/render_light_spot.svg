@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>render_light_spot</title>
+<path d="M 27 17 L 60 33 L 33 60 L 17 27 Z" fill="#b9ddf8"/>
+<path d="M 33.06 59.94 A 19 6 -45 1 0 59.94 33.06 A 19 6 -45 1 0 33.06 59.94 Z" fill="#328bd3"/>
+<path d="M 13 5 L 31 13 L 13 31 L 5 13 Z" fill="#8e9faf" stroke="#8e9faf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>end_cap_inward</title>
+<path d="M 4 12 L 58 12 L 58 52 L 4 52 Z" fill="#e2e8ef"/>
+<path d="M 4 12 L 58 12 L 58 21 L 4 21 Z" fill="#8e9faf"/>
+<path d="M 4 43 L 58 43 L 58 52 L 4 52 Z" fill="#8e9faf"/>
+<path d="M 26 21 L 36 21 L 36 43 L 26 43 Z" fill="#328bd3"/>
+<path d="M 60 32 L 46.3 32" fill="none" stroke="#236ead" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 40 32 L 49 36.95 L 49 27.05 Z" fill="#236ead" stroke="#236ead" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

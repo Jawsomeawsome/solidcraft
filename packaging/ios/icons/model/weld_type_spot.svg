@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_type_spot</title>
+<path d="M 5 22 L 59 22 L 59 32 L 5 32 Z" fill="#b8c3cf"/>
+<path d="M 5 32 L 59 32 L 59 42 L 5 42 Z" fill="#8e9faf"/>
+<path d="M 20 32 A 12 6.5 0 1 0 44 32 A 12 6.5 0 1 0 20 32 Z" fill="#328bd3"/>
+<path d="M 25 4 L 39 4 L 39 12 L 36 20 L 28 20 L 25 12 Z" fill="#236ead"/>
+<path d="M 25 60 L 39 60 L 39 52 L 36 44 L 28 44 L 25 52 Z" fill="#236ead"/>
+</svg>

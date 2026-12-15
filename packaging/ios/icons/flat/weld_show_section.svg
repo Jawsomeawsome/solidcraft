@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_show_section</title>
+<path d="M 14 23 L 50 23 A 9 9 0 0 1 59 32 L 59 32 A 9 9 0 0 1 50 41 L 14 41 A 9 9 0 0 1 5 32 L 5 32 A 9 9 0 0 1 14 23 Z" fill="currentColor"/>
+<path d="M 30 8 L 30 56" fill="none" stroke="#ffffff" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 30 8 L 30 56" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 30 8 L 41.7 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 8 L 39 3.05 L 39 12.95 Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 30 56 L 41.7 56" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 56 L 39 51.05 L 39 60.95 Z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

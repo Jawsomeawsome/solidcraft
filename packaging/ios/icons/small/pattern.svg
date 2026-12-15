@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>pattern</title>
+<path d="M 7 5 L 27 5 A 2 2 0 0 1 29 7 L 29 27 A 2 2 0 0 1 27 29 L 7 29 A 2 2 0 0 1 5 27 L 5 7 A 2 2 0 0 1 7 5 Z" fill="#8e9faf"/>
+<path d="M 37 5 L 57 5 A 2 2 0 0 1 59 7 L 59 27 A 2 2 0 0 1 57 29 L 37 29 A 2 2 0 0 1 35 27 L 35 7 A 2 2 0 0 1 37 5 Z" fill="#328bd3"/>
+<path d="M 7 35 L 27 35 A 2 2 0 0 1 29 37 L 29 57 A 2 2 0 0 1 27 59 L 7 59 A 2 2 0 0 1 5 57 L 5 37 A 2 2 0 0 1 7 35 Z" fill="#328bd3"/>
+<path d="M 37 35 L 57 35 A 2 2 0 0 1 59 37 L 59 57 A 2 2 0 0 1 57 59 L 37 59 A 2 2 0 0 1 35 57 L 35 37 A 2 2 0 0 1 37 35 Z" fill="#328bd3"/>
+</svg>

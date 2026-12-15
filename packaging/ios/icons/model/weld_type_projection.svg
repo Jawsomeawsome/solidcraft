@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_type_projection</title>
+<path d="M 5 22 L 59 22 L 59 32 L 5 32 Z" fill="#b8c3cf"/>
+<path d="M 5 32 L 59 32 L 59 42 L 5 42 Z" fill="#8e9faf"/>
+<path d="M 12 32 A 7 6 0 1 0 26 32 A 7 6 0 1 0 12 32 Z" fill="#328bd3"/>
+<path d="M 38 32 A 7 6 0 1 0 52 32 A 7 6 0 1 0 38 32 Z" fill="#328bd3"/>
+<path d="M 11 8 L 53 8 A 2 2 0 0 1 55 10 L 55 18 A 2 2 0 0 1 53 20 L 11 20 A 2 2 0 0 1 9 18 L 9 10 A 2 2 0 0 1 11 8 Z" fill="#236ead"/>
+<path d="M 11 44 L 53 44 A 2 2 0 0 1 55 46 L 55 54 A 2 2 0 0 1 53 56 L 11 56 A 2 2 0 0 1 9 54 L 9 46 A 2 2 0 0 1 11 44 Z" fill="#236ead"/>
+</svg>

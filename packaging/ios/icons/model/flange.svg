@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>flange</title>
+<path d="M 5 45 L 40 45 L 40 55 L 5 55 Z" fill="#b8c3cf"/>
+<path d="M 40 45 L 40 55 L 45 55 A 10 10 0 0 0 55 45 L 55 9 L 45 9 L 45 45 Z" fill="#328bd3"/>
+</svg>

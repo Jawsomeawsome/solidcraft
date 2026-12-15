@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>loft</title>
+<path d="M 8 54 C 10 34 24 24 24 12 L 44 12 C 44 26 56 34 56 54 Z" fill="#b9ddf8"/>
+<path d="M 8 54 A 24 6 0 1 0 56 54 A 24 6 0 1 0 8 54 Z" fill="#236ead"/>
+<path d="M 24 12 A 10 3.5 0 1 0 44 12 A 10 3.5 0 1 0 24 12 Z" fill="#236ead"/>
+</svg>

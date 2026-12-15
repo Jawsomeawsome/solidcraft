@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>constrainer</title>
+<path d="M 8 56 L 8 16 L 48 56 Z" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="44" cy="21" r="17.5" fill="#ffffff"/>
+<circle cx="44" cy="21" r="15" fill="#236ead"/>
+<path d="M 36 28 L 52 28" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 44 28 L 44 13" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

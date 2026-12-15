@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>dogbone</title>
+<path d="M 8 8 L 56 8 A 3 3 0 0 1 59 11 L 59 53 A 3 3 0 0 1 56 56 L 8 56 A 3 3 0 0 1 5 53 L 5 11 A 3 3 0 0 1 8 8 Z" fill="#b8c3cf"/>
+<path d="M 17 4 L 47 4 L 47 36 L 17 36 Z" fill="#ffffff"/>
+<circle cx="17" cy="36" r="7" fill="#ffffff"/>
+<circle cx="17" cy="36" r="7" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="47" cy="36" r="7" fill="#ffffff"/>
+<circle cx="47" cy="36" r="7" fill="none" stroke="#236ead" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

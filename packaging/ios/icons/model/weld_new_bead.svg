@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>weld_new_bead</title>
+<defs><clipPath id="c0"><path d="M 15 22 L 41 22 A 6 6 0 0 1 47 28 L 47 28 A 6 6 0 0 1 41 34 L 15 34 A 6 6 0 0 1 9 28 L 9 28 A 6 6 0 0 1 15 22 Z"/></clipPath></defs>
+<path d="M 5 8 L 59 8 L 59 28 L 5 28 Z" fill="#b8c3cf"/>
+<path d="M 5 28 L 59 28 L 59 48 L 5 48 Z" fill="#8e9faf"/>
+<path d="M 15 22 L 41 22 A 6 6 0 0 1 47 28 L 47 28 A 6 6 0 0 1 41 34 L 15 34 A 6 6 0 0 1 9 28 L 9 28 A 6 6 0 0 1 15 22 Z" fill="#328bd3"/>
+<g clip-path="url(#c0)">
+<path d="M 13.49 34.57 A 7.44 7.44 0 0 0 17.44 28 A 7.44 7.44 0 0 0 13.49 21.43" fill="none" stroke="#b9ddf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 21.99 34.57 A 7.44 7.44 0 0 0 25.94 28 A 7.44 7.44 0 0 0 21.99 21.43" fill="none" stroke="#b9ddf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 30.49 34.57 A 7.44 7.44 0 0 0 34.44 28 A 7.44 7.44 0 0 0 30.49 21.43" fill="none" stroke="#b9ddf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 38.99 34.57 A 7.44 7.44 0 0 0 42.94 28 A 7.44 7.44 0 0 0 38.99 21.43" fill="none" stroke="#b9ddf8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<circle cx="48" cy="48" r="12.2" fill="#ffffff"/>
+<circle cx="48" cy="48" r="10" fill="#236ead"/>
+<path d="M 43 48 L 53 48" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 43 L 48 53" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
