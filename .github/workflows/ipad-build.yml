@@ -33,9 +33,24 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Add swap
+        # wasm-bindgen and wasm-opt hold the whole app's wasm in memory (several hundred MB on
+        # disk); without more room the hosted runner is shut down while they run.
+        run: |
+          sudo fallocate -l 24G /mnt/ipad-build.swap
+          sudo chmod 600 /mnt/ipad-build.swap
+          sudo mkswap /mnt/ipad-build.swap
+          sudo swapon /mnt/ipad-build.swap
+          free -h
+          df -h / /mnt
       - uses: dtolnay/rust-toolchain@1.99.1
         with:
           targets: wasm32-unknown-unknown
+      # Keeps the compiled crates between runs, also after a failed one: a cold build is 25 minutes.
+      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
+        with:
+          key: ipad-web
+          cache-on-failure: true
       - name: Install trunk
         env:
           TRUNK_VERSION: v0.21.14
