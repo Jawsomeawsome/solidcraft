@@ -120,6 +120,10 @@ MARK = """fn brand_mark_styled(p: &egui::Painter, c: Pos2, height: f32, colours:
 """
 
 
+LINKS_FILE = "crates/ui-egui/src/links.rs"
+LINKS_PATTERN = re.compile(r"pub const LINKS: &\[Link\] = &\[\n.*?\n\];\n", re.S)
+
+
 def rename_messages(node, key=""):
     """Returns `node` with the name replaced in its texts, and how many texts changed."""
     if isinstance(node, dict):
@@ -174,6 +178,16 @@ def main():
         problems.append(f"{MARK_FILE}: expected the function brand_mark_styled once, found it {found} times")
     else:
         writes[MARK_FILE] = text
+
+    # The Donate and Discord links are SolidCraft's own (its maintainer's donation page and its
+    # community): a renamed build must not send its users there. Every place that shows them
+    # reads this one list, so emptying it removes the pills, the menu entries and the buttons.
+    text = read(LINKS_FILE)
+    text, found = LINKS_PATTERN.subn("pub const LINKS: &[Link] = &[];\n", text)
+    if found != 1:
+        problems.append(f"{LINKS_FILE}: expected the list LINKS once, found it {found} times")
+    else:
+        writes[LINKS_FILE] = text
 
     icons = own_icons(problems)
     writes.update(icons)
