@@ -121,6 +121,17 @@ jobs:
         run: command -v xcodegen >/dev/null || brew install xcodegen
       - name: Build
         run: bash packaging/ios/build.sh --skip-web
+      - name: Start it in an iPad simulator and take screenshots
+        # The only run of the app before a device. Its failure must not hold back the build.
+        continue-on-error: true
+        timeout-minutes: 15
+        run: bash packaging/ios/simulator-shots.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: ipad-screenshots
+          path: dist/release/screenshots
+          if-no-files-found: warn
       - name: Sign and upload to TestFlight
         if: env.ASC_KEY_ID != ''
         env:
