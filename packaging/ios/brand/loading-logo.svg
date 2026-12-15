@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="3dfusion Studio">
+  <polygon points="512,190 792,351 512,512 232,351" fill="#ffb852"/>
+  <polygon points="232,351 512,512 512,834 232,673" fill="#ff8a1f"/>
+  <polygon points="512,512 792,351 792,673 512,834" fill="#d66800"/>
+</svg>
