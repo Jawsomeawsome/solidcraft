@@ -129,6 +129,14 @@ jobs:
           python3 packaging/ios/tools/check-asc-key.py "$key" || status=$?
           rm -f "$key"
           exit $status
+      - name: Use the newest Xcode
+        # App Store Connect refuses uploads built with an SDK older than iOS 26; the image
+        # default is an older Xcode, so pick the newest one installed.
+        run: |
+          xcode="$(ls -d /Applications/Xcode_[0-9]*.app | sort -V | tail -1)"
+          echo "using $xcode"
+          echo "DEVELOPER_DIR=$xcode/Contents/Developer" >> "$GITHUB_ENV"
+          DEVELOPER_DIR="$xcode/Contents/Developer" xcodebuild -version -sdk iphoneos SDKVersion
       - name: Install XcodeGen
         run: command -v xcodegen >/dev/null || brew install xcodegen
       - name: Build
