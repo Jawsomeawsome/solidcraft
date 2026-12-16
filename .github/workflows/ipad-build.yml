@@ -117,6 +117,18 @@ jobs:
         with:
           name: ipad-web
           path: dist/web
+      - name: Check the signing key
+        # First, so a wrong secret shows in a minute and not after the whole build.
+        if: env.ASC_KEY_ID != ''
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          key="$RUNNER_TEMP/asc-check.p8"
+          (umask 077 && printf '%s\n' "$ASC_KEY_P8" > "$key")
+          status=0
+          python3 packaging/ios/tools/check-asc-key.py "$key" || status=$?
+          rm -f "$key"
+          exit $status
       - name: Install XcodeGen
         run: command -v xcodegen >/dev/null || brew install xcodegen
       - name: Build

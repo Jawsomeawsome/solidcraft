@@ -27,6 +27,8 @@ KEYS="$(mktemp -d)"
 trap 'rm -rf "$KEYS"' EXIT
 KEY="$KEYS/AuthKey_$ASC_KEY_ID.p8"
 (umask 077 && printf '%s\n' "$ASC_KEY_P8" > "$KEY")
+# Xcode only says "Communication with Apple failed (401)": this says which value is wrong.
+python3 "$IOS/tools/check-asc-key.py" "$KEY"
 AUTH=(-allowProvisioningUpdates -authenticationKeyPath "$KEY"
   -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID")
 
